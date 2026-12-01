@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-01",
+  "page": "hep-ph-2026-12-01.html",
+  "built": "2026-12-01",
+  "code": "9ce8316673b1",
+  "nlist": 38,
+  "nrel": 10,
+  "top": [
+   {
+    "arxiv": "2610.18974",
+    "title": "Exothermic dark-photon dark matter and the LZ high-recoil event: finite-reheating constraints",
+    "score": 60.8,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2611.38193",
+    "title": "Explicit CP-violating effects on Spin-0 Dark Matter in the I(2+1)HDM with a $Z_2$ symmetry",
+    "score": 52.2,
+    "section": "new"
+   },
+   {
+    "arxiv": "2610.23658",
+    "title": "Hidden Sector Relic Abundances from an Effective Planck Mass",
+    "score": 44.9,
+    "section": "replacement"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "page": "hep-ph-2026-11-30.html",
+  "built": "2026-12-01",
+  "code": "9ce8316673b1",
+  "nlist": 125,
+  "nrel": 40,
+  "top": [
+   {
+    "arxiv": "2601.00436",
+    "title": "Anatomy of RHN DM relic in the vanilla scotogenic neutrino mass model",
+    "score": 68.4,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2611.16553",
+    "title": "Inelastic Scalar Dark Matter in a Gauged $U(1)_{B-L}$ Model and its LZ Phenomenology",
+    "score": 60.0,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2607.29618",
+    "title": "Inflation and Reheating by Dynamical Torsion",
+    "score": 59.0,
+    "section": "replacement"
+   }
+  ]
+ },
+ {
   "date": "2026-11-26",
   "page": "hep-ph-2026-11-26.html",
   "built": "2026-11-28",
