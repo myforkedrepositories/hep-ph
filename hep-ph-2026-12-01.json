@@ -14,10 +14,10 @@
 "2856850"
 ],
 "citE": [
-"3205585",
 "3169232",
-"3138530",
+"3205585",
 "3206196",
+"3138530",
 "3118148",
 "3033967",
 "2866569",
@@ -28,29 +28,29 @@
 ],
 "topR": [
 [
-0.047,
+0.048,
 "3184726"
 ],
 [
-0.041,
+0.042,
 "2856850"
 ],
 [
-0.04,
+0.041,
 "3130296"
 ]
 ],
 "topE": [
 [
-0.742,
+1.0,
 "3215016"
 ],
 [
-0.181,
+0.179,
 "3202840"
 ],
 [
-0.164,
+0.161,
 "3207263"
 ]
 ],
@@ -68,7 +68,7 @@
 0.0,
 0.63
 ],
-"score": 60.8
+"score": 60.9
 },
 {
 "arxiv": "2611.38193",
@@ -112,11 +112,11 @@
 ],
 [
 0.296,
-"2962229"
+"2037238"
 ],
 [
 0.296,
-"2037238"
+"2962229"
 ]
 ],
 "isme": false,
@@ -149,8 +149,8 @@
 "abstract": "Hidden sectors are generic in beyond the Standard Model constructions and string compactifications. We consider models featuring hidden sectors that have dark matter candidates. The relic density is set in part by the energy-injecting inflaton branching ratio $B$ to the sector. We develop a general framework to determine the dependence on $B$ for thermalized hidden sectors by defining an effective Planck mass for the Boltzmann equations for the hidden sector degrees of freedom. We apply this framework to several representative examples, including freeze-out/freeze-in WIMPs and multi-component dark matter. We find that the fractional energy density carried by freeze-out relics (in both single and multi-component models) and monopoles produced from second order phase transitions scale as $B^{1/4}$ and thus may lead to an overclosure problem, even with $B \\ll 1$. On the other hand, the energy density of freeze-in relics scales as $B^{5/4}$ and is thus cosmologically irrelevant for sufficiently small $B$. Finally, we discuss the cumulative implications of a large number of hidden sectors.",
 "citR": [],
 "citE": [
-"2795517",
 "1907913",
+"2795517",
 "1607216"
 ],
 "topR": [
@@ -237,7 +237,7 @@
 "2772591"
 ],
 [
-0.092,
+0.093,
 "3115426"
 ],
 [
@@ -269,7 +269,7 @@
 "section": "replacement",
 "recid": "3168800",
 "src": "INSPIRE",
-"nref": 50,
+"nref": 51,
 "title": "Search for Invisibly Decaying Light Scalars at the FCC-ee",
 "authors": [
 "Aman Desai",
@@ -282,11 +282,11 @@
 ],
 "topR": [
 [
-0.035,
+0.036,
 "1455793"
 ],
 [
-0.024,
+0.025,
 "3094526"
 ],
 [
@@ -296,11 +296,11 @@
 ],
 "topE": [
 [
-0.078,
+0.08,
 "2686887"
 ],
 [
-0.058,
+0.06,
 "3133857"
 ],
 [
@@ -320,11 +320,11 @@
 "parts": [
 0.45,
 0.11,
-0.22,
+0.23,
 0.0,
-0.73
+0.72
 ],
-"score": 29.5
+"score": 29.7
 },
 {
 "arxiv": "2611.38197",
@@ -347,7 +347,7 @@
 "2794409"
 ],
 [
-0.02,
+0.019,
 "1832796"
 ],
 [
@@ -357,16 +357,16 @@
 ],
 "topE": [
 [
+0.095,
+"3235692"
+],
+[
 0.06,
 "3232197"
 ],
 [
-0.057,
+0.056,
 "3152711"
-],
-[
-0.053,
-"3207263"
 ]
 ],
 "isme": false,
@@ -381,11 +381,11 @@
 "parts": [
 0.45,
 0.07,
-0.17,
+0.27,
 0.0,
 0.63
 ],
-"score": 26.7
+"score": 28.2
 },
 {
 "arxiv": "2611.38723",
@@ -404,7 +404,7 @@
 ],
 "topR": [
 [
-0.047,
+0.046,
 "3130296"
 ],
 [
@@ -422,12 +422,12 @@
 "3092207"
 ],
 [
-0.111,
+0.109,
 "3095306"
 ],
 [
-0.049,
-"2941092"
+0.056,
+"3235692"
 ]
 ],
 "isme": false,
@@ -436,7 +436,7 @@
 "watch": [],
 "parts": [
 0.45,
-0.13,
+0.12,
 0.34,
 0.0,
 0.0
@@ -505,7 +505,7 @@
 0.25,
 0.34,
 0.5,
-0.17
+0.16
 ],
 "score": 19.1
 },
@@ -722,7 +722,7 @@
 ],
 "topE": [
 [
-0.086,
+0.084,
 "3095306"
 ],
 [
@@ -745,7 +745,7 @@
 0.0,
 0.0
 ],
-"score": 7.5
+"score": 7.4
 },
 {
 "arxiv": "2611.38173",
@@ -848,7 +848,7 @@
 "3148101"
 ],
 [
-0.052,
+0.051,
 "2692782"
 ]
 ],
@@ -1003,7 +1003,7 @@
 "1941263"
 ],
 [
-0.02,
+0.021,
 "1955022"
 ]
 ],
@@ -1504,7 +1504,7 @@
 "authors": [
 "Luiz L. Lopes"
 ],
-"abstract": "Thermodynamic consistency is not always explicitly verified in recent applications of non-constant bag models. Here, I derive consistent quark-matter equations of state for density-dependent and chemical-potential-dependent bag functions. The rearrangement terms modify chemical potentials and pressure in the former case, and number and energy densities in the latter. Both the first law of thermodynamics and the Euler relation are explicitly verified. Woods--Saxon-type parametrizations show that omitting these terms can overestimate maximum stellar masses. A consistent color-flavor-locked model reaches $M_{\\max}=2.33\\,M_\\odot$ and predicts $Λ_{1.4}=578$, satisfying the adopted constraints from PSR J0740+6620 and GW170817 while recovering the conformal limit, $v_s^2\\rightarrow1/3$, at asymptotically high densities.",
+"abstract": "Thermodynamic consistency is not always explicitly verified in recent applications of non-constant bag models. Here, I derive consistent quark-matter equations of state for density-dependent and chemical-potential-dependent bag functions. This leads to the onset of rearrangement terms that modify chemical potentials and pressure in the former case, and number and energy densities in the latter. After explicitly verifying that both formulations satisfy the first law of thermodynamics and the Euler relation, I investigate their stellar predictions using a Woods--Saxon-type parametrization. I find that omitting the rearrangement terms can overestimate maximum stellar masses. A consistent color-flavor-locked model reaches $M_{\\max}=2.33\\,M_\\odot$ and predicts $Λ_{1.4}=578$, satisfying the adopted constraints from PSR J0740+6620 and GW170817 while recovering the conformal limit, $v_s^2\\rightarrow1/3$, at asymptotically high densities.",
 "citR": [],
 "citE": [],
 "topR": [
@@ -1943,6 +1943,63 @@
 "score": 0.8
 },
 {
+"arxiv": "2611.38358",
+"section": "new",
+"recid": "3235544",
+"src": "INSPIRE",
+"nref": 46,
+"title": "$\\mathcal{O}(v^4)$ corrections and resummation of relativistic corrections to gluon fragmentation into ${}^1S_0^{[1,8]}$ states",
+"authors": [
+"Sai Cui",
+"Guang-Zhi Xu",
+"Yi-Jie Li",
+"Kui-Yong Liu"
+],
+"abstract": "Within the nonrelativistic QCD (NRQCD) factorization framework and based on the Collins--Soper operator definition of fragmentation functions, we compute the relativistic corrections to gluon fragmentation into pseudoscalar \\(S\\)-wave heavy-quark pairs in the \\({}^1S_0^{[1,8]}\\) channels. By matching the full QCD partonic fragmentation function onto the NRQCD factorization formula, we extract the fixed-order short-distance coefficients through \\(\\mathcal O(v^4)\\), building on the known leading-order and \\(\\mathcal O(v^2)\\) results. We further perform the resummation of these relativistic corrections to obtain the fragmentation function. Our results provide higher-order relativistic inputs for gluon fragmentation into pseudoscalar \\(S\\)-wave quarkonia and can be applied to precision predictions for \\(η_c\\) and \\(η_b\\) production in the large-transverse-momentum region.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+],
+[
+0.0,
+"824906"
+]
+],
+"topE": [
+[
+0.014,
+"3232825"
+],
+[
+0.003,
+"1688995"
+],
+[
+0.003,
+"3193100"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.04,
+0.0,
+0.0
+],
+"score": 0.6
+},
+{
 "arxiv": "2611.38527",
 "section": "new",
 "recid": "3235536",
@@ -2117,63 +2174,6 @@
 0.0
 ],
 "score": 0.6
-},
-{
-"arxiv": "2611.38358",
-"section": "new",
-"recid": "3235544",
-"src": "INSPIRE",
-"nref": 46,
-"title": "$\\mathcal{O}(v^4)$ corrections and resummation of relativistic corrections to gluon fragmentation into ${}^1S_0^{[1,8]}$ states",
-"authors": [
-"Sai Cui",
-"Guang-Zhi Xu",
-"Yi-Jie Li",
-"Kui-Yong Liu"
-],
-"abstract": "Within the nonrelativistic QCD (NRQCD) factorization framework and based on the Collins--Soper operator definition of fragmentation functions, we compute the relativistic corrections to gluon fragmentation into pseudoscalar \\(S\\)-wave heavy-quark pairs in the \\({}^1S_0^{[1,8]}\\) channels. By matching the full QCD partonic fragmentation function onto the NRQCD factorization formula, we extract the fixed-order short-distance coefficients through \\(\\mathcal O(v^4)\\), building on the known leading-order and \\(\\mathcal O(v^2)\\) results. We further perform the resummation of these relativistic corrections to obtain the fragmentation function. Our results provide higher-order relativistic inputs for gluon fragmentation into pseudoscalar \\(S\\)-wave quarkonia and can be applied to precision predictions for \\(η_c\\) and \\(η_b\\) production in the large-transverse-momentum region.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-],
-[
-0.0,
-"824906"
-]
-],
-"topE": [
-[
-0.003,
-"1688995"
-],
-[
-0.003,
-"3193100"
-],
-[
-0.002,
-"2817040"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.01,
-0.0,
-0.0
-],
-"score": 0.1
 },
 {
 "arxiv": "2611.38374",

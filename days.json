@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-02",
+  "page": "hep-ph-2026-12-02.html",
+  "built": "2026-12-02",
+  "code": "9ce8316673b1",
+  "nlist": 97,
+  "nrel": 20,
+  "top": [
+   {
+    "arxiv": "2609.21011",
+    "title": "Endothermic Z'-Portal Dark Matter: LZ-LHC Complementarity",
+    "score": 48.2,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2611.26303",
+    "title": "Towards Consistent Thermal Resummation: Improved Partial Dressing for Precise Phase Transition Predictions",
+    "score": 44.8,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.00367",
+    "title": "Searching for Dark Matter Lines in the Public XRISM Archive and Prospects",
+    "score": 41.0,
+    "section": "cross"
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "page": "hep-ph-2026-12-01.html",
-  "built": "2026-12-01",
+  "built": "2026-12-02",
   "code": "9ce8316673b1",
   "nlist": 38,
   "nrel": 10,
@@ -10,7 +38,7 @@
    {
     "arxiv": "2610.18974",
     "title": "Exothermic dark-photon dark matter and the LZ high-recoil event: finite-reheating constraints",
-    "score": 60.8,
+    "score": 60.9,
     "section": "replacement"
    },
    {
@@ -30,7 +58,7 @@
  {
   "date": "2026-11-30",
   "page": "hep-ph-2026-11-30.html",
-  "built": "2026-12-01",
+  "built": "2026-12-02",
   "code": "9ce8316673b1",
   "nlist": 125,
   "nrel": 40,
@@ -38,7 +66,7 @@
    {
     "arxiv": "2601.00436",
     "title": "Anatomy of RHN DM relic in the vanilla scotogenic neutrino mass model",
-    "score": 68.4,
+    "score": 68.3,
     "section": "replacement"
    },
    {

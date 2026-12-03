@@ -17,20 +17,20 @@
 "1413755"
 ],
 "citE": [
-"3070024",
 "3096515",
-"2134261",
+"3070024",
 "2514136",
+"2134261",
 "3084425",
-"2712207",
 "1937330",
-"2855372",
+"2712207",
 "2962467",
+"2855372",
 "2638716",
 "2072357",
 "2940359",
-"2115290",
 "1918090",
+"2115290",
 "1493855",
 "2740358",
 "1333250",
@@ -60,7 +60,7 @@
 "3152380"
 ],
 [
-0.189,
+0.19,
 "2514136"
 ]
 ],
@@ -72,8 +72,8 @@
 "dark matter mass",
 "neutrino oscillation data",
 "lepton flavor violation",
-"dark matter candidate",
 "direct detection",
+"dark matter candidate",
 "neutrino mass",
 "dark matter"
 ],
@@ -85,7 +85,7 @@
 0.0,
 0.94
 ],
-"score": 68.4
+"score": 68.3
 },
 {
 "arxiv": "2611.16553",
@@ -125,15 +125,15 @@
 ],
 "topE": [
 [
-0.456,
+0.458,
 "3202840"
 ],
 [
-0.291,
+0.354,
 "3215016"
 ],
 [
-0.211,
+0.21,
 "3207263"
 ]
 ],
@@ -153,7 +153,7 @@
 0.11,
 1,
 0.0,
-0.84
+0.83
 ],
 "score": 60.0
 },
@@ -272,7 +272,7 @@
 ],
 "topE": [
 [
-0.131,
+0.132,
 "2900461"
 ],
 [
@@ -290,8 +290,8 @@
 "mass below",
 "primordial black hole",
 "thermal relic",
-"dark matter candidate",
 "direct detection",
+"dark matter candidate",
 "direct detection experiment",
 "dark matter model",
 "dark matter"
@@ -345,7 +345,7 @@
 "1625258"
 ],
 [
-0.119,
+0.118,
 "3062873"
 ],
 [
@@ -397,8 +397,8 @@
 "3097570",
 "3176531",
 "1844771",
-"2064804",
 "1763808",
+"2064804",
 "1803656",
 "1518747"
 ],
@@ -478,7 +478,7 @@
 "3146383"
 ],
 [
-0.021,
+0.02,
 "3130296"
 ],
 [
@@ -488,15 +488,15 @@
 ],
 "topE": [
 [
-0.325,
+0.326,
 "3202840"
 ],
 [
-0.214,
+0.197,
 "3215016"
 ],
 [
-0.194,
+0.193,
 "3201080"
 ]
 ],
@@ -512,9 +512,9 @@
 0.09,
 0.93,
 0.0,
-0.28
+0.26
 ],
-"score": 51.2
+"score": 51.1
 },
 {
 "arxiv": "2601.18708",
@@ -555,7 +555,7 @@
 "3110806"
 ],
 [
-0.094,
+0.095,
 "3207263"
 ],
 [
@@ -666,7 +666,7 @@
 "1941263"
 ],
 [
-0.055,
+0.056,
 "1597138"
 ],
 [
@@ -701,7 +701,7 @@
 0.28,
 0.23,
 0.0,
-0.58
+0.57
 ],
 "score": 34.6
 },
@@ -862,11 +862,11 @@
 "3128752"
 ],
 [
-0.153,
+0.152,
 "2706040"
 ],
 [
-0.141,
+0.14,
 "2928725"
 ]
 ],
@@ -883,7 +883,7 @@
 0.0,
 0.14
 ],
-"score": 28.2
+"score": 28.1
 },
 {
 "arxiv": "2611.35101",
@@ -906,7 +906,7 @@
 ],
 "topR": [
 [
-0.038,
+0.037,
 "1869725"
 ],
 [
@@ -924,7 +924,7 @@
 "2688651"
 ],
 [
-0.066,
+0.065,
 "3125191"
 ],
 [
@@ -944,7 +944,7 @@
 0.12,
 0.2,
 0.0,
-0.29
+0.28
 ],
 "score": 26.2
 },
@@ -987,7 +987,7 @@
 "2750594"
 ],
 [
-0.148,
+0.149,
 "3190827"
 ],
 [
@@ -1006,11 +1006,11 @@
 "parts": [
 0.11,
 0.21,
-0.5,
+0.49,
 0.0,
 0.54
 ],
-"score": 23.1
+"score": 23.0
 },
 {
 "arxiv": "2611.35596",
@@ -1164,11 +1164,11 @@
 ],
 [
 0.022,
-"3227657"
+"1783234"
 ],
 [
-0.022,
-"1783234"
+0.02,
+"3227657"
 ]
 ],
 "isme": false,
@@ -1182,7 +1182,7 @@
 0.0,
 0.0
 ],
-"score": 20.8
+"score": 20.9
 },
 {
 "arxiv": "2504.16525",
@@ -1199,7 +1199,7 @@
 "citE": [],
 "topR": [
 [
-0.044,
+0.043,
 "1803365"
 ],
 [
@@ -1221,7 +1221,7 @@
 "2960546"
 ],
 [
-0.06,
+0.059,
 "2784023"
 ]
 ],
@@ -1244,7 +1244,7 @@
 0.0,
 0.93
 ],
-"score": 19.6
+"score": 19.5
 },
 {
 "arxiv": "2608.25504",
@@ -1341,16 +1341,16 @@
 ],
 "topE": [
 [
-0.035,
+0.034,
 "3227657"
 ],
 [
-0.018,
-"3214449"
+0.025,
+"3232825"
 ],
 [
-0.016,
-"3206672"
+0.017,
+"3214449"
 ]
 ],
 "isme": false,
@@ -1407,7 +1407,7 @@
 "3193100"
 ],
 [
-0.016,
+0.015,
 "3227657"
 ]
 ],
@@ -1518,7 +1518,7 @@
 ],
 "topE": [
 [
-0.029,
+0.028,
 "3206672"
 ],
 [
@@ -2057,7 +2057,7 @@
 "2074575"
 ],
 [
-0.016,
+0.015,
 "3227657"
 ]
 ],
@@ -2171,7 +2171,7 @@
 "3154646"
 ],
 [
-0.017,
+0.018,
 "3178456"
 ],
 [
@@ -2234,7 +2234,7 @@
 "3091093"
 ],
 [
-0.013,
+0.012,
 "3227657"
 ]
 ],
@@ -2288,11 +2288,11 @@
 ],
 [
 0.014,
-"3227657"
+"3193100"
 ],
 [
-0.014,
-"3193100"
+0.013,
+"3227657"
 ]
 ],
 "isme": false,
@@ -2523,7 +2523,7 @@
 "2926248"
 ],
 [
-0.041,
+0.04,
 "2671757"
 ]
 ],
@@ -2540,7 +2540,7 @@
 0.08,
 0.37,
 0.0,
-0.54
+0.53
 ],
 "score": 13.4
 },
@@ -2627,7 +2627,7 @@
 "1402978"
 ],
 [
-0.006,
+0.005,
 "3094526"
 ]
 ],
@@ -2652,7 +2652,7 @@
 "parts": [
 0.0,
 0.1,
-0.63,
+0.64,
 0.0,
 0.0
 ],
@@ -2773,7 +2773,7 @@
 0.07,
 0.27,
 0.0,
-0.31
+0.32
 ],
 "score": 11.4
 },
@@ -2833,7 +2833,7 @@
 0.15,
 0.27,
 0.0,
-0.05
+0.04
 ],
 "score": 11.1
 },
@@ -3238,9 +3238,9 @@
 0.11,
 0.2,
 0.0,
-0.1
+0.09
 ],
-"score": 7.1
+"score": 7.0
 },
 {
 "arxiv": "2611.37658",
@@ -3278,7 +3278,7 @@
 "1625119"
 ],
 [
-0.055,
+0.056,
 "1615480"
 ],
 [
@@ -3292,12 +3292,68 @@
 "watch": [],
 "parts": [
 0.0,
-0.13,
+0.14,
 0.19,
 0.0,
 0.0
 ],
-"score": 6.8
+"score": 6.9
+},
+{
+"arxiv": "2611.37016",
+"section": "new",
+"recid": "3234630",
+"src": "INSPIRE",
+"nref": 48,
+"title": "Mass reach for vector-like lepton doublets, singlets and triplets at FCC-hh with NLO+NNLL predictions",
+"authors": [
+"H. Denizli",
+"A. Cavus",
+"A. Senol"
+],
+"abstract": "Vector-like leptons (VLLs) appear in many extensions of the Standard Model, including composite Higgs, grand-unified and flavour models. Their electroweak pair production makes them a natural target for a future hadron collider. With the baseline energy of the Future Circular hadron collider (FCC-hh) now set to $\\sqrt{s}=84.6$ TeV, we assess the reach for VLLs at this energy and at 100 TeV. Drell-Yan pair production is computed at next-to-leading order in QCD matched to threshold resummation at next-to-next-to-leading logarithmic accuracy (NLO+NNLL), including scale and parton-distribution uncertainties. These predictions are combined with detector-level searches for doublet, singlet and triplet VLLs mixing with taus, electrons, muons or any combination of them. For 30 ab$^{-1}$ at 84.6 TeV and a 10% background uncertainty, multilepton final states exclude doublets at 95% CL up to 6.4 TeV for tau mixing and up to 9.3-9.65 TeV for electron or muon mixing. Singlets seldom produce several charged leptons, but a search for an opposite-sign lepton pair and a boosted Z- or Higgs-boson jet excludes them up to 3.45 TeV for tau mixing, a scenario for which earlier projections found no sensitivity, and 5.7-6.0 TeV for electron or muon mixing. Type-III triplets, whose Majorana neutral states give same-sign dileptons, are excluded up to 5.6 TeV and 8.4-8.75 TeV in the same two cases. At 100 TeV the reach for electron and muon mixing is 11-16% higher. Compared with a leading-order normalisation, the NLO+NNLL predictions raise the reach by 0.25-0.5 TeV and reduce its scale uncertainty from up to 170 GeV to below 5 GeV. The remaining theoretical uncertainty of 60-200 GeV comes almost entirely from parton distributions at large momentum fractions.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.019,
+"1455793"
+],
+[
+0.013,
+"3146383"
+],
+[
+0.012,
+"1832796"
+]
+],
+"topE": [
+[
+0.105,
+"2710594"
+],
+[
+0.062,
+"2664140"
+],
+[
+0.056,
+"3073459"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.06,
+0.3,
+0.0,
+0.02
+],
+"score": 6.4
 },
 {
 "arxiv": "2610.38463",
@@ -3352,62 +3408,6 @@
 0.0
 ],
 "score": 6.4
-},
-{
-"arxiv": "2611.37016",
-"section": "new",
-"recid": "3234630",
-"src": "INSPIRE",
-"nref": 48,
-"title": "Mass reach for vector-like lepton doublets, singlets and triplets at FCC-hh with NLO+NNLL predictions",
-"authors": [
-"H. Denizli",
-"A. Cavus",
-"A. Senol"
-],
-"abstract": "Vector-like leptons (VLLs) appear in many extensions of the Standard Model, including composite Higgs, grand-unified and flavour models. Their electroweak pair production makes them a natural target for a future hadron collider. With the baseline energy of the Future Circular hadron collider (FCC-hh) now set to $\\sqrt{s}=84.6$ TeV, we assess the reach for VLLs at this energy and at 100 TeV. Drell-Yan pair production is computed at next-to-leading order in QCD matched to threshold resummation at next-to-next-to-leading logarithmic accuracy (NLO+NNLL), including scale and parton-distribution uncertainties. These predictions are combined with detector-level searches for doublet, singlet and triplet VLLs mixing with taus, electrons, muons or any combination of them. For 30 ab$^{-1}$ at 84.6 TeV and a 10% background uncertainty, multilepton final states exclude doublets at 95% CL up to 6.4 TeV for tau mixing and up to 9.3-9.65 TeV for electron or muon mixing. Singlets seldom produce several charged leptons, but a search for an opposite-sign lepton pair and a boosted Z- or Higgs-boson jet excludes them up to 3.45 TeV for tau mixing, a scenario for which earlier projections found no sensitivity, and 5.7-6.0 TeV for electron or muon mixing. Type-III triplets, whose Majorana neutral states give same-sign dileptons, are excluded up to 5.6 TeV and 8.4-8.75 TeV in the same two cases. At 100 TeV the reach for electron and muon mixing is 11-16% higher. Compared with a leading-order normalisation, the NLO+NNLL predictions raise the reach by 0.25-0.5 TeV and reduce its scale uncertainty from up to 170 GeV to below 5 GeV. The remaining theoretical uncertainty of 60-200 GeV comes almost entirely from parton distributions at large momentum fractions.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.019,
-"1455793"
-],
-[
-0.013,
-"3146383"
-],
-[
-0.012,
-"1832796"
-]
-],
-"topE": [
-[
-0.105,
-"2710594"
-],
-[
-0.062,
-"2664140"
-],
-[
-0.056,
-"3073459"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.06,
-0.3,
-0.0,
-0.01
-],
-"score": 6.3
 },
 {
 "arxiv": "2611.35084",
@@ -3556,7 +3556,7 @@
 ],
 "topE": [
 [
-0.06,
+0.061,
 "1455732"
 ],
 [
@@ -3744,7 +3744,7 @@
 0.0,
 0.0
 ],
-"score": 4.8
+"score": 4.7
 },
 {
 "arxiv": "2611.37733",
@@ -3979,6 +3979,62 @@
 "score": 4.3
 },
 {
+"arxiv": "2611.36320",
+"section": "cross",
+"recid": "3234348",
+"src": "INSPIRE",
+"nref": 65,
+"title": "Integrating Quantum Fields and Gravitation",
+"authors": [
+"Vasilios Zarikas"
+],
+"abstract": "We propose a novel construction that couples quantum fields to classical gravity using the tangent bundle of spacetime. The integration has been acheived by formulating field local dynamics on the Minkowski tangent space associated with each event of the classical spacetime. Fields are quantized and renormalized in these tangent Minkowski fibers, and a geometrical transport law relates their profiles at different spacetime events. A localization positive-operator-valued measure (POVM) resolves each field into localized modes, assigns them positive shares that sum to the total renormalized energy, and characterizes their spatial extent and quantum uncertainties. Another central ingredient of the theoy is a geometric criterion for how much of each mode's energy gravitates. A mode contributes the energy contained in the region where the full classical metric, pulled back to the tangent space, agrees with the Minkowski metric within a universal tolerance. The contributions of all modes enter a single classical Einstein equation, with a stress response that balances changes in gravitating energy and momentum. The transport law recovers the proper-time phase and gravitational frequency shift of quantum matter, in accord with matter-wave experiments. We also construct an explicit unitary transport for a complex scalar field in a radiation universe. Two gravitational consequences follow. The tangent Minkowski reference vacuum contributes no gravitational source at any epoch. In the expanding cosmologies studied here, a progressively larger fraction of the energy of a thermal gas of bosons and fermions gravitates, and we calculate the quantum and thermal fluctuations of that contribution.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.015,
+"636564"
+],
+[
+0.009,
+"695291"
+],
+[
+0.008,
+"643759"
+]
+],
+"topE": [
+[
+0.019,
+"2861411"
+],
+[
+0.011,
+"2806875"
+],
+[
+0.01,
+"3089716"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [
+"complex scalar"
+],
+"watch": [],
+"parts": [
+0.0,
+0.04,
+0.05,
+0.0,
+0.21
+],
+"score": 4.2
+},
+{
 "arxiv": "2609.10668",
 "section": "replacement",
 "recid": "3202333",
@@ -4030,62 +4086,6 @@
 0.0,
 0.03,
 0.09,
-0.0,
-0.21
-],
-"score": 4.3
-},
-{
-"arxiv": "2611.36320",
-"section": "cross",
-"recid": "3234348",
-"src": "INSPIRE",
-"nref": 65,
-"title": "Integrating Quantum Fields and Gravitation",
-"authors": [
-"Vasilios Zarikas"
-],
-"abstract": "We propose a novel construction that couples quantum fields to classical gravity using the tangent bundle of spacetime. The integration has been acheived by formulating field local dynamics on the Minkowski tangent space associated with each event of the classical spacetime. Fields are quantized and renormalized in these tangent Minkowski fibers, and a geometrical transport law relates their profiles at different spacetime events. A localization positive-operator-valued measure (POVM) resolves each field into localized modes, assigns them positive shares that sum to the total renormalized energy, and characterizes their spatial extent and quantum uncertainties. Another central ingredient of the theoy is a geometric criterion for how much of each mode's energy gravitates. A mode contributes the energy contained in the region where the full classical metric, pulled back to the tangent space, agrees with the Minkowski metric within a universal tolerance. The contributions of all modes enter a single classical Einstein equation, with a stress response that balances changes in gravitating energy and momentum. The transport law recovers the proper-time phase and gravitational frequency shift of quantum matter, in accord with matter-wave experiments. We also construct an explicit unitary transport for a complex scalar field in a radiation universe. Two gravitational consequences follow. The tangent Minkowski reference vacuum contributes no gravitational source at any epoch. In the expanding cosmologies studied here, a progressively larger fraction of the energy of a thermal gas of bosons and fermions gravitates, and we calculate the quantum and thermal fluctuations of that contribution.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.015,
-"636564"
-],
-[
-0.009,
-"695291"
-],
-[
-0.008,
-"643759"
-]
-],
-"topE": [
-[
-0.019,
-"2861411"
-],
-[
-0.011,
-"2806875"
-],
-[
-0.01,
-"3089716"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [
-"complex scalar"
-],
-"watch": [],
-"parts": [
-0.0,
-0.04,
-0.05,
 0.0,
 0.21
 ],
@@ -4709,7 +4709,7 @@
 0.02,
 0.07,
 0.0,
-0.16
+0.15
 ],
 "score": 3.1
 },
@@ -5029,7 +5029,7 @@
 "3206672"
 ],
 [
-0.032,
+0.031,
 "3179956"
 ],
 [
@@ -5217,62 +5217,6 @@
 "score": 2.2
 },
 {
-"arxiv": "2611.37144",
-"section": "cross",
-"recid": "3234613",
-"src": "INSPIRE",
-"nref": 48,
-"title": "Integration by parts and dlog differential equations for strongly mixed cosmological correlators",
-"authors": [
-"Pratik Chattopadhyay",
-"Jiaqi Chen",
-"Ye Zhou"
-],
-"abstract": "We establish universal formulas for recursive integration-by-parts reduction and $\\mathrm{d}\\log$ differential equations to compute inflationary correlators in strongly mixed regimes, including cases with unequal sound speeds. In this regime, the solutions of the equations of motion are no longer Hankel functions. We evaluate all master integrals of the three-point correlators family and obtain the late-time bispectra induced by the four cubic interactions $σ^3$, $\\dotπσ^2$, $\\dotπ^2σ$, and $\\dotπ^3$ for various relative sound speeds.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-],
-[
-0.0,
-"824906"
-]
-],
-"topE": [
-[
-0.048,
-"2737356"
-],
-[
-0.02,
-"3177342"
-],
-[
-0.014,
-"2677060"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.14,
-0.0,
-0.0
-],
-"score": 2.1
-},
-{
 "arxiv": "2607.10404",
 "section": "replacement",
 "recid": "3179978",
@@ -5381,6 +5325,62 @@
 0.13
 ],
 "score": 2.1
+},
+{
+"arxiv": "2611.37144",
+"section": "cross",
+"recid": "3234613",
+"src": "INSPIRE",
+"nref": 48,
+"title": "Integration by parts and dlog differential equations for strongly mixed cosmological correlators",
+"authors": [
+"Pratik Chattopadhyay",
+"Jiaqi Chen",
+"Ye Zhou"
+],
+"abstract": "We establish universal formulas for recursive integration-by-parts reduction and $\\mathrm{d}\\log$ differential equations to compute inflationary correlators in strongly mixed regimes, including cases with unequal sound speeds. In this regime, the solutions of the equations of motion are no longer Hankel functions. We evaluate all master integrals of the three-point correlators family and obtain the late-time bispectra induced by the four cubic interactions $σ^3$, $\\dotπσ^2$, $\\dotπ^2σ$, and $\\dotπ^3$ for various relative sound speeds.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+],
+[
+0.0,
+"824906"
+]
+],
+"topE": [
+[
+0.047,
+"2737356"
+],
+[
+0.02,
+"3177342"
+],
+[
+0.014,
+"2677060"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.14,
+0.0,
+0.0
+],
+"score": 2.0
 },
 {
 "arxiv": "2602.00537",
@@ -6316,12 +6316,12 @@
 "2942039"
 ],
 [
-0.011,
-"3216106"
+0.01,
+"3233000"
 ],
 [
-0.004,
-"2817040"
+0.01,
+"3216106"
 ]
 ],
 "isme": false,
@@ -6331,7 +6331,7 @@
 "parts": [
 0.0,
 0.0,
-0.04,
+0.05,
 0.0,
 0.0
 ],
@@ -6543,8 +6543,8 @@
 "2817040"
 ],
 [
-0.012,
-"2617409"
+0.014,
+"3233342"
 ],
 [
 0.012,
@@ -6601,7 +6601,7 @@
 "2817040"
 ],
 [
-0.011,
+0.012,
 "2864372"
 ],
 [
