@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-03",
+  "page": "hep-ph-2026-12-03.html",
+  "built": "2026-12-03",
+  "code": "9ce8316673b1",
+  "nlist": 76,
+  "nrel": 22,
+  "top": [
+   {
+    "arxiv": "2606.28699",
+    "title": "Gravitational waves from graviton bremsstrahlung in scalar leptoquark decays",
+    "score": 65.0,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.02500",
+    "title": "Ring neutrino mass model of a non-holomorphic modular $A_4$ symmetry",
+    "score": 59.1,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.03373",
+    "title": "Production of Heavy Neutral Lepton via Charged Higgs at Muon Collider",
+    "score": 47.2,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-02",
   "page": "hep-ph-2026-12-02.html",
-  "built": "2026-12-02",
+  "built": "2026-12-03",
   "code": "9ce8316673b1",
   "nlist": 97,
   "nrel": 20,
@@ -30,7 +58,7 @@
  {
   "date": "2026-12-01",
   "page": "hep-ph-2026-12-01.html",
-  "built": "2026-12-02",
+  "built": "2026-12-03",
   "code": "9ce8316673b1",
   "nlist": 38,
   "nrel": 10,
