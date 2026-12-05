@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-04",
+  "page": "hep-ph-2026-12-04.html",
+  "built": "2026-12-05",
+  "code": "9ce8316673b1",
+  "nlist": 83,
+  "nrel": 29,
+  "top": [
+   {
+    "arxiv": "2609.13038",
+    "title": "Can a minimal radiative seesaw explain the LZ 248 keV event?",
+    "score": 62.3,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2609.06571",
+    "title": "The Inert Doublet Model of Dark Matter and the LUX-ZEPLIN High-Recoil Event",
+    "score": 53.1,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.04478",
+    "title": "Gravitational Waves from an Early Matter Era: Into the Nonlinear Regime",
+    "score": 45.6,
+    "section": "cross"
+   }
+  ]
+ },
+ {
   "date": "2026-12-03",
   "page": "hep-ph-2026-12-03.html",
-  "built": "2026-12-03",
+  "built": "2026-12-05",
   "code": "9ce8316673b1",
   "nlist": 76,
   "nrel": 22,
@@ -30,7 +58,7 @@
  {
   "date": "2026-12-02",
   "page": "hep-ph-2026-12-02.html",
-  "built": "2026-12-03",
+  "built": "2026-12-05",
   "code": "9ce8316673b1",
   "nlist": 97,
   "nrel": 20,
