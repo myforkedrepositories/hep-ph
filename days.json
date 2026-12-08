@@ -1,8 +1,64 @@
 [
  {
+  "date": "2026-12-08",
+  "page": "hep-ph-2026-12-08.html",
+  "built": "2026-12-08",
+  "code": "9ce8316673b1",
+  "nlist": 116,
+  "nrel": 34,
+  "top": [
+   {
+    "arxiv": "2511.21520",
+    "title": "Freeze-in at Low Reheating and Direct Detection of Fermion Dark Matter",
+    "score": 73.0,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2607.23152",
+    "title": "High-frequency gravitational waves from axion inflation in the weak-backreaction regime",
+    "score": 66.2,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.10002",
+    "title": "Probing reheating temperature in non-thermal leptogenesis from inflaton decay",
+    "score": 63.9,
+    "section": "new"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "page": "hep-ph-2026-12-07.html",
+  "built": "2026-12-08",
+  "code": "9ce8316673b1",
+  "nlist": 71,
+  "nrel": 22,
+  "top": [
+   {
+    "arxiv": "2609.03648",
+    "title": "Light Leptoquarks in a Dark Sector: Scalar Dark Matter, Neutrino Mass, and Collider Signatures",
+    "score": 63.4,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.07366",
+    "title": "Long-lived dark photons and axion-like particles from low reheating freeze-in at the FCC-ee",
+    "score": 57.1,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.06769",
+    "title": "Survey of Intermediate Matter Domination: Complementarity between Gravitational Wave and Laboratory Searches",
+    "score": 51.6,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "page": "hep-ph-2026-12-04.html",
-  "built": "2026-12-05",
+  "built": "2026-12-08",
   "code": "9ce8316673b1",
   "nlist": 83,
   "nrel": 29,

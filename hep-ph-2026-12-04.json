@@ -276,9 +276,9 @@
 "abstract": "The Schwarzschild metric, which describes the spacetime of a non-rotating, uncharged black hole, has a curvature singularity at the origin. Proposals to regularise this singularity modify the event horizon and the predicted Hawking radiation spectra. In this work we consider the regularised Bardeen, Hayward, Simpson-Visser and D'Ambrosio-Rovelli spacetime metrics, assuming self-similar or remnant evolution. We simulate the expected photon spectra of these regular black holes and compute the constraints that could be placed on these metrics if an exploding Schwarzschild black hole were observed by the gamma-ray observatories HAWC or CTA South. We find that an explosion at a distance of 0.01 -- 1\\,pc could probe regularising parameters $\\frak{l} \\gtrsim 0.1$ and $M_\\text{ext} \\gtrsim 10^6$\\,g in the self-similar and remnant scenarios, respectively.",
 "citR": [],
 "citE": [
-"2900461",
-"3165453",
 "3157897",
+"3165453",
+"2900461",
 "2091707"
 ],
 "topR": [
@@ -327,7 +327,7 @@
 "section": "replacement",
 "recid": "3120711",
 "src": "INSPIRE",
-"nref": 137,
+"nref": 143,
 "title": "Gauge-independent gravitational waves from a minimal dark $U(1)$ sector with viable dark matter candidates",
 "authors": [
 "Wan-Zhe Feng",
@@ -344,25 +344,25 @@
 "2787890"
 ],
 [
-0.023,
+0.022,
 "1854224"
 ],
 [
-0.017,
+0.016,
 "2790381"
 ]
 ],
 "topE": [
 [
-0.161,
+0.157,
 "2928725"
 ],
 [
-0.144,
+0.14,
 "3128752"
 ],
 [
-0.141,
+0.137,
 "2862278"
 ]
 ],
@@ -378,12 +378,12 @@
 "watch": [],
 "parts": [
 0.45,
-0.1,
-0.46,
+0.09,
+0.45,
 0.0,
 0.76
 ],
-"score": 33.2
+"score": 32.9
 },
 {
 "arxiv": "2612.04501",
@@ -1453,7 +1453,7 @@
 "section": "new",
 "recid": "3237461",
 "src": "INSPIRE",
-"nref": 145,
+"nref": 148,
 "title": "Probing Strong First-Order Electroweak Phase Transitions in the Inverted Type-I Two-Higgs-Doublet Model at the HL-LHC and ILC",
 "authors": [
 "Kingman Cheung",
@@ -1468,7 +1468,7 @@
 ],
 "topR": [
 [
-0.044,
+0.043,
 "1455793"
 ],
 [
@@ -1482,15 +1482,15 @@
 ],
 "topE": [
 [
-0.095,
+0.094,
 "2128137"
 ],
 [
-0.087,
+0.085,
 "3175584"
 ],
 [
-0.079,
+0.078,
 "2734072"
 ]
 ],
@@ -1507,7 +1507,7 @@
 0.0,
 0.14
 ],
-"score": 11.1
+"score": 11.0
 },
 {
 "arxiv": "2603.28881",
