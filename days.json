@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-09",
+  "page": "hep-ph-2026-12-09.html",
+  "built": "2026-12-09",
+  "code": "9ce8316673b1",
+  "nlist": 77,
+  "nrel": 27,
+  "top": [
+   {
+    "arxiv": "2608.06957",
+    "title": "Probing dark matter through charged Higgs pair production at future multi-TeV muon colliders: A machine-learning analysis",
+    "score": 60.9,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.13696",
+    "title": "Linear Perturbation Theory for Cosmological First-Order Phase Transitions",
+    "score": 50.7,
+    "section": "cross"
+   },
+   {
+    "arxiv": "2612.13695",
+    "title": "Bubble Walls Revive Primordial Black Holes from Supercooled Phase Transitions",
+    "score": 50.1,
+    "section": "cross"
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "page": "hep-ph-2026-12-08.html",
-  "built": "2026-12-08",
+  "built": "2026-12-09",
   "code": "9ce8316673b1",
   "nlist": 116,
   "nrel": 34,
@@ -16,7 +44,7 @@
    {
     "arxiv": "2607.23152",
     "title": "High-frequency gravitational waves from axion inflation in the weak-backreaction regime",
-    "score": 66.2,
+    "score": 65.8,
     "section": "replacement"
    },
    {
@@ -30,7 +58,7 @@
  {
   "date": "2026-12-07",
   "page": "hep-ph-2026-12-07.html",
-  "built": "2026-12-08",
+  "built": "2026-12-09",
   "code": "9ce8316673b1",
   "nlist": 71,
   "nrel": 22,
