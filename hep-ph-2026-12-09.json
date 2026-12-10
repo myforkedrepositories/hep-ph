@@ -2466,6 +2466,64 @@
 "score": 6.2
 },
 {
+"arxiv": "2607.15050",
+"section": "replacement",
+"recid": "3180990",
+"src": "INSPIRE",
+"nref": 244,
+"title": "Radiative corrections in neutral-current (anti)neutrino elastic scattering at $\\text{GeV}$ energies I: Nucleon targets",
+"authors": [
+"Yi Chen",
+"Oleksandr Tomalak",
+"Bing-Song Zou"
+],
+"abstract": "We introduce radiative corrections in neutral-current (anti)neutrino-nucleon elastic scattering at $\\mathrm{GeV}$ energies within the effective field theory framework. We factorize cross sections into soft and hard functions, clarify the (anti)neutrino flavor dependence at both amplitude and cross-section levels, and improve the quantum chromodynamics (QCD) contributions to low-energy neutral-current processes. The radiative corrections at the single-nucleon level reach a magnitude comparable to the tree-level contributions from strange quarks. We also compare our results with the experimental data from BNL E734 and MiniBooNE collaborations, finding excellent agreements with the experimental data.",
+"citR": [],
+"citE": [
+"2817040"
+],
+"topR": [
+[
+0.022,
+"3146383"
+],
+[
+0.009,
+"1455793"
+],
+[
+0.009,
+"1854224"
+]
+],
+"topE": [
+[
+0.051,
+"3214448"
+],
+[
+0.029,
+"2817040"
+],
+[
+0.028,
+"3083722"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.06,
+0.06,
+0.15,
+0.0,
+0.0
+],
+"score": 6.1
+},
+{
 "arxiv": "2611.07013",
 "section": "cross",
 "recid": "3224007",
@@ -2522,64 +2580,6 @@
 0.25,
 0.0,
 0.14
-],
-"score": 6.0
-},
-{
-"arxiv": "2607.15050",
-"section": "replacement",
-"recid": "3180990",
-"src": "INSPIRE",
-"nref": 237,
-"title": "Radiative corrections in neutral-current (anti)neutrino elastic scattering at $\\text{GeV}$ energies I: Nucleon targets",
-"authors": [
-"Yi Chen",
-"Oleksandr Tomalak",
-"Bing-Song Zou"
-],
-"abstract": "We introduce radiative corrections in neutral-current (anti)neutrino-nucleon elastic scattering at $\\mathrm{GeV}$ energies within the effective field theory framework. We factorize cross sections into soft and hard functions, clarify the (anti)neutrino flavor dependence at both amplitude and cross-section levels, and improve the quantum chromodynamics (QCD) contributions to low-energy neutral-current processes. The radiative corrections at the single-nucleon level reach a magnitude comparable to the tree-level contributions from strange quarks. We also compare our results with the experimental data from BNL E734 and MiniBooNE collaborations, finding excellent agreements with the experimental data.",
-"citR": [],
-"citE": [
-"2817040"
-],
-"topR": [
-[
-0.022,
-"3146383"
-],
-[
-0.009,
-"1854224"
-],
-[
-0.002,
-"3184726"
-]
-],
-"topE": [
-[
-0.052,
-"3214448"
-],
-[
-0.031,
-"3083722"
-],
-[
-0.028,
-"2817040"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.06,
-0.06,
-0.15,
-0.0,
-0.0
 ],
 "score": 6.0
 },
@@ -2754,7 +2754,7 @@
 "section": "replacement",
 "recid": "3186832",
 "src": "INSPIRE",
-"nref": 84,
+"nref": 83,
 "title": "Extra-dimensional Origins of Chemical Potentials at the Cosmological Collider",
 "authors": [
 "Raman Sundrum",
@@ -2765,7 +2765,7 @@
 "citE": [],
 "topR": [
 [
-0.017,
+0.022,
 "1941263"
 ],
 [
@@ -2783,7 +2783,7 @@
 "2737356"
 ],
 [
-0.049,
+0.053,
 "2154677"
 ],
 [
@@ -2797,12 +2797,12 @@
 "watch": [],
 "parts": [
 0.0,
-0.05,
+0.06,
 0.16,
 0.0,
 0.0
 ],
-"score": 4.0
+"score": 4.3
 },
 {
 "arxiv": "2604.16691",

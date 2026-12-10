@@ -12,9 +12,9 @@
 ],
 "abstract": "We investigate dark matter production via freeze-in at low instantaneous reheating temperatures within a simple model of fermionic dark matter interacting through a singlet pseudoscalar mediator. Dark matter is produced through pseudoscalar decays and loop-induced scattering processes. We consider two scenarios in which the mediator either reaches or fails to reach thermal equilibrium with the Standard Model sector. We show that the observed relic abundance can be reproduced in both cases, although the thermal mediator scenario leads to negligible direct-detection prospects. In contrast, the non-thermal mediator scenario allows for larger Yukawa couplings, making loop-induced processes the dominant contribution to dark matter production and opening up prospects for direct detection. We compute the corresponding spin-independent scattering cross section and derive current constraints from LZ as well as invisible Higgs decays and discuss detection prospects for the projected sensitivities from XLZD.",
 "citR": [
-"2856850",
 "2686856",
-"1990302"
+"1990302",
+"2856850"
 ],
 "citE": [
 "3170413",
@@ -23,8 +23,8 @@
 "2904509",
 "3033967",
 "1253718",
-"2784023",
 "2860397",
+"2784023",
 "1862649",
 "2672276",
 "2740358"
@@ -91,9 +91,9 @@
 ],
 "abstract": "Axion inflation, characterized by a Chern-Simons interaction between the inflaton and a gauge field, provides a powerful mechanism for generating primordial gravitational waves (GWs) through tachyonic enhancement of the gauge field. While recent literature has predominantly focused on the Strong Backreaction (SB) regime to maximize GW signals for future interferometers, this regime suffers from computational complexities as well as the risk of overproducing scalar perturbations. In this work, we investigate gauge field amplification and GW production strictly within the theoretically safer Weak Backreaction (WB) regime, with a particular focus on the largely unexplored non-instantaneous reheating phase. Because the tachyonic enhancement during slow-roll typically increases as inflation approaches its end, it is crucial to investigate how the production of GWs behaves at the very end of inflation and thereafter. By continuously tracking the evolution from slow-roll through reheating to radiation domination, we present a complete picture of inflationary and post-inflationary GW production in this framework. A particularly interesting feature of the post-inflationary phase is that the oscillatory behavior of the inflaton during reheating leads to frequent sign-flips of the instability parameter $ξ$, exciting both helical modes of the gauge field. Our analysis reveals that axion inflation can naturally generate one of the strongest known primordial GW signals at high-frequency bands. The yield is relevant for future precision measurements of the effective number of neutrino species, $N_{\\rm eff}$, and also strongly motivates the development of novel high-frequency GW detectors.",
 "citR": [
+"2787444",
 "2627241",
-"2663002",
-"2787444"
+"2663002"
 ],
 "citE": [
 "3112949",
@@ -105,8 +105,8 @@
 "2900457",
 "2921206",
 "2843535",
-"2164553",
 "2756278",
+"2164553",
 "2804246",
 "2741270",
 "2712219",
@@ -1178,7 +1178,7 @@
 "recid": "3239192",
 "src": "INSPIRE",
 "nref": 58,
-"title": "Determination of \\texorpdfstring{$α_s(M_Z)$}{alpha\\_s(M\\_Z)} from QCD sum rules for the moments of charm-quark pseudoscalar current correlators",
+"title": "Determination of $α_s(M_Z)$ from QCD sum rules for the moments of charm-quark pseudoscalar current correlators",
 "authors": [
 "Qing Yu",
 "Hua Zhou",
@@ -3273,42 +3273,47 @@
 "section": "cross",
 "recid": "3239576",
 "src": "INSPIRE",
-"nref": 107,
-"title": "Projected sensitivity of a spinor Bose-Einstein condensate comagnetometer to proton monopole-dipole interactions",
+"nref": 139,
+"title": "Design and projected sensitivity of a spinor Bose-Einstein condensate comagnetometer for monopole-dipole searches",
 "authors": [
 "Wenjing Zhou",
+"Bertran Soria Pastor",
+"Marek Kopciuch",
+"Zoi Sargianni",
+"Sara Pancaldi",
+"Aleksandra Sierant",
 "Diego Blas",
 "Morgan W. Mitchell"
 ],
-"abstract": "Light spin-zero bosons with scalar and pseudoscalar couplings mediate a parity- and time-reversal-violating monopole-dipole interaction between unpolarized matter and polarized spins. For proton spins, the interaction has been probed directly only at ranges $λ\\gtrsim$ 5 mm; below this range, laboratory limits are inferred from neutron-dominated nuclei through nuclear-spin models. We analyze a direct search with a single-domain $^{87}$Rb spinor Bose-Einstein condensate in close proximity to a source mass. The F=1 and F=2 manifolds act as two co-located magnetometers that precess in opposite directions in a magnetic field but in the same direction under the exotic interaction. They thus form a natural comagnetometer, in which the sum of their precession angles suppresses field noise by a measured 44 dB and a weighted sum cancels the field altogether. Taking as a starting point the demonstrated magnetometry [Palacios et al. Proc. Nat. Acad. Sci. \\textbf{119}, e2115339119 (2022)] and comagnetometry [Gomez et al. Phys. Ref. Lett. \\textbf{124}, 170401 (2020)] performance of the $^{87}$Rb single-domain spinor condensate at ICFO [Palacios et al. New J. Phys. \\textbf{20}, 053008 (2018)], we study the projected sensitivity as a function of source-mass geometry and in-progress improvements to atom loading methods, trap beam geometry, and magnetic environment. With an insulating bismuth germanate source mass with a spherical top, whose apex sits 50 $μ$m below the center of the condensate, one week of acquisition would reach $|g_s^N g_p^p|\\approx 2\\times10^{-22}$ with these upgrades and $3\\times10^{-24}$ at the projection-noise limit ($λ=100\\, μ$m, 95\\% C.L.). This is more than three and five orders of magnitude below existing laboratory limits. The improvement covers boson masses of 0.3-50 meV/c$^2$ after the upgrades and 0.09-70 meV/c$^2$ at the projection-noise limit.",
+"abstract": "Light spin-zero bosons with scalar and pseudoscalar couplings mediate a parity- and time-reversal-violating monopole-dipole interaction between unpolarized nucleons $N$ and the spins of polarized fermions $X$. This Yukawa-like potential has strength $|g_s^N g_p^X|$ and range $λ$, the reduced Compton wavelength of the boson. For proton spins, this interaction has been probed directly with meter-scale and larger source-spin separations using alkali vapors, and with angstrom-scale ones in molecules. Between these scales, laboratory limits come mostly from neutron-dominated nuclei, through nuclear-spin models. A single-domain $^{87}$Rb spinor Bose-Einstein condensate (SBEC) allows a direct search with the source only tens of micrometers away, with a sensitivity well beyond both molecular searches and neutron-inferred limits. We describe the design of a $^{87}$Rb spinor condensate comagnetometer, whose $F=1$ and $F=2$ hyperfine manifolds naturally provide co-located spin-precession magnetometers. We review how one- and two-body effects govern the stability, lifetime and spin dynamics of the condensate, and what this implies for the comagnetometer. We then project its statistical sensitivity for achievable atom numbers, cycle times, trap geometries and magnetic environment. With a bismuth germanate source mass $50\\,μ$m from the atoms, one week of acquisition would test $|g_s^N g_p^p|$ to $2\\times10^{-22}$ with demonstrated comagnetometer readout sensitivity and to $3\\times10^{-24}$ at the projection-noise limit ($λ=100\\,μ$m, 95% confidence level), more than three and five orders of magnitude, respectively, below existing laboratory limits. The improvement spans boson masses of 0.3-50 meV$/c^2$ and 0.09-70 meV$/c^2$, respectively.",
 "citR": [],
 "citE": [],
 "topR": [
 [
-0.035,
+0.038,
 "1941263"
 ],
 [
-0.03,
+0.027,
 "1955022"
 ],
 [
-0.021,
+0.018,
 "1597138"
 ]
 ],
 "topE": [
 [
-0.038,
-"1625119"
-],
-[
-0.038,
-"1895597"
-],
-[
-0.037,
+0.039,
 "2691930"
+],
+[
+0.038,
+"2969908"
+],
+[
+0.036,
+"1895232"
 ]
 ],
 "isme": false,
@@ -3322,7 +3327,7 @@
 0.0,
 0.0
 ],
-"score": 4.9
+"score": 5.0
 },
 {
 "arxiv": "2612.09063",
