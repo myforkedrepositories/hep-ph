@@ -25,7 +25,7 @@
 "3130296"
 ],
 [
-0.024,
+0.025,
 "3146383"
 ],
 [
@@ -35,11 +35,11 @@
 ],
 "topE": [
 [
-0.283,
+0.287,
 "3202840"
 ],
 [
-0.224,
+0.223,
 "3215016"
 ],
 [
@@ -61,11 +61,11 @@
 "parts": [
 0.95,
 0.11,
-0.81,
+0.82,
 0.0,
 0.84
 ],
-"score": 57.0
+"score": 57.2
 },
 {
 "arxiv": "2612.14546",
@@ -198,9 +198,9 @@
 0.14,
 0.36,
 0.0,
-0.4
+0.39
 ],
-"score": 48.0
+"score": 47.9
 },
 {
 "arxiv": "2602.07380",
@@ -309,7 +309,7 @@
 "3190925"
 ],
 [
-0.085,
+0.086,
 "2736974"
 ]
 ],
@@ -416,7 +416,7 @@
 "1941263"
 ],
 [
-0.057,
+0.056,
 "1607572"
 ],
 [
@@ -479,7 +479,7 @@
 ],
 [
 0.01,
-"1832796"
+"1663960"
 ]
 ],
 "topE": [
@@ -509,7 +509,7 @@
 0.05,
 0.33,
 0.0,
-0.51
+0.5
 ],
 "score": 27.4
 },
@@ -780,7 +780,7 @@
 ],
 "topE": [
 [
-0.11,
+0.109,
 "2861411"
 ],
 [
@@ -809,7 +809,7 @@
 1,
 0.21
 ],
-"score": 19.9
+"score": 19.8
 },
 {
 "arxiv": "2603.05372",
@@ -851,7 +851,7 @@
 "3148101"
 ],
 [
-0.088,
+0.087,
 "2692782"
 ]
 ],
@@ -1369,11 +1369,11 @@
 ],
 "topE": [
 [
-0.153,
+0.16,
 "3183493"
 ],
 [
-0.074,
+0.075,
 "3147101"
 ],
 [
@@ -1390,11 +1390,11 @@
 "parts": [
 0.0,
 0.19,
-0.44,
+0.46,
 0.0,
 0.1
 ],
-"score": 13.1
+"score": 13.4
 },
 {
 "arxiv": "2612.15469",
@@ -1551,7 +1551,7 @@
 "3144122"
 ],
 [
-0.049,
+0.05,
 "2932612"
 ]
 ],
@@ -1568,7 +1568,7 @@
 0.0,
 0.19
 ],
-"score": 9.4
+"score": 9.3
 },
 {
 "arxiv": "2612.13828",
@@ -1795,7 +1795,7 @@
 "3148101"
 ],
 [
-0.023,
+0.024,
 "3178456"
 ]
 ],
@@ -2679,66 +2679,6 @@
 "score": 4.8
 },
 {
-"arxiv": "2612.14006",
-"section": "new",
-"recid": "3240192",
-"src": "INSPIRE",
-"nref": 50,
-"title": "Was the MARVEL Experiment Sensitive to the Migdal Effect?",
-"authors": [
-"Peter Cox",
-"Matthew J. Dolan",
-"Christopher McCabe",
-"Harry M. Quiney"
-],
-"abstract": "The Migdal effect, the ionisation of an atom following a sudden nuclear recoil, is widely used to extend the sensitivity of dark matter direct-detection experiments, but has proved difficult to observe in neutron scattering. The MARVEL Collaboration recently reported a $5σ$ observation of the Migdal effect; however, their theoretical prediction, on which the Migdal interpretation rests, replaced the ionisation probabilities of hydrogen with those of helium, asserting without demonstration that the two agree. Using long-established results in atomic physics, we calculate the ionisation probability for atomic hydrogen, exact in the non-relativistic and sudden limits. In the signal region, it is around 100 times smaller than MARVEL's value. We find that the total predicted Migdal signal is reduced by a factor of 11, to 0.42 events, which, together with the expected background of 0.23 events, is difficult to reconcile with the 6 events observed. The MARVEL experiment therefore did not have the claimed sensitivity to the Migdal effect with the published data.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.012,
-"2794409"
-],
-[
-0.011,
-"1955022"
-],
-[
-0.0,
-"926166"
-]
-],
-"topE": [
-[
-0.024,
-"1399202"
-],
-[
-0.019,
-"2795517"
-],
-[
-0.016,
-"1741056"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [
-"nuclear recoil",
-"dark matter"
-],
-"watch": [],
-"parts": [
-0.0,
-0.03,
-0.07,
-0.0,
-0.26
-],
-"score": 4.7
-},
-{
 "arxiv": "2608.00120",
 "section": "replacement",
 "recid": "3186422",
@@ -2860,6 +2800,66 @@
 "score": 4.7
 },
 {
+"arxiv": "2612.14006",
+"section": "new",
+"recid": "3240192",
+"src": "INSPIRE",
+"nref": 50,
+"title": "Was the MARVEL Experiment Sensitive to the Migdal Effect?",
+"authors": [
+"Peter Cox",
+"Matthew J. Dolan",
+"Christopher McCabe",
+"Harry M. Quiney"
+],
+"abstract": "The Migdal effect, the ionisation of an atom following a sudden nuclear recoil, is widely used to extend the sensitivity of dark matter direct-detection experiments, but has proved difficult to observe in neutron scattering. The MARVEL Collaboration recently reported a $5σ$ observation of the Migdal effect; however, their theoretical prediction, on which the Migdal interpretation rests, replaced the ionisation probabilities of hydrogen with those of helium, asserting without demonstration that the two agree. Using long-established results in atomic physics, we calculate the ionisation probability for atomic hydrogen, exact in the non-relativistic and sudden limits. In the signal region, it is around 100 times smaller than MARVEL's value. We find that the total predicted Migdal signal is reduced by a factor of 11, to 0.42 events, which, together with the expected background of 0.23 events, is difficult to reconcile with the 6 events observed. The MARVEL experiment therefore did not have the claimed sensitivity to the Migdal effect with the published data.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.012,
+"2794409"
+],
+[
+0.01,
+"1955022"
+],
+[
+0.0,
+"926166"
+]
+],
+"topE": [
+[
+0.023,
+"1399202"
+],
+[
+0.019,
+"2795517"
+],
+[
+0.016,
+"1741056"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [
+"nuclear recoil",
+"dark matter"
+],
+"watch": [],
+"parts": [
+0.0,
+0.03,
+0.07,
+0.0,
+0.26
+],
+"score": 4.6
+},
+{
 "arxiv": "2611.35801",
 "section": "replacement",
 "recid": "3234472",
@@ -2898,7 +2898,7 @@
 ],
 [
 0.032,
-"3203037"
+"1674879"
 ]
 ],
 "isme": false,
@@ -2972,6 +2972,62 @@
 0.0
 ],
 "score": 4.3
+},
+{
+"arxiv": "2612.15414",
+"section": "cross",
+"recid": "3240392",
+"src": "INSPIRE",
+"nref": 62,
+"title": "Hyperons, trapped neutrinos and the fate of quark cores in isentropic proto-neutron stars",
+"authors": [
+"J. P. Carlomagno",
+"G. A. Contrera",
+"A. G. Grunfeld"
+],
+"abstract": "We study hot isentropic hybrid stars with a color-superconducting quark core and a hyperonic hadronic mantle. Quark matter is described by a nonlocal chiral quark model with scalar, vector and diquark interactions, and hadronic matter by the DD2 density dependent relativistic mean-field model extended with hyperons and the $φ$ meson. A scan of quark couplings and bag pressure in cold matter shows that the transition chemical potential controls the quark-core size, while the quark couplings set the maximum mass. We select two sets with the same quark phase and $M_{\\max}\\simeq 2.06\\, M_\\odot$ that deconfine before (set A) and after (set B) the hyperon onset, and study them at $s/n_B=1-5$, with trapped neutrinos ($Y_l=0.4$) and in neutrino-free matter. The mixed phase joining the isentropes has ends at different temperatures: matter heats up as it deconfines at low entropy and cools down at high entropy. At finite entropy the sets become similar: trapped neutrinos lower the transition density and suppress hyperons, whereas temperature populates them, giving about 10\\% or more hyperons at the transition for $s/n_B\\gtrsim 3$. In neutrino-free matter at low entropy, hyperons delay the deconfinement of set B to the end of the stellar sequence. The deconfinement onset mass grows with entropy, while the maximum mass of the hybrid branch stays at $2.0-2.2$ $M_\\odot$; twin-like configurations appear for set A at high entropy in neutrino-free matter and, with a purely nucleonic hadronic phase, also with trapped neutrinos and for set B. Following a proto-neutron star at fixed baryonic mass, the quark core present at birth is erased during deleptonization: for set A it reappears as the star cools, whereas for set B hyperons prevent this over a range of masses. Neither set shows a delayed collapse to a black hole.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+],
+[
+0.0,
+"824906"
+]
+],
+"topE": [
+[
+0.095,
+"3088166"
+],
+[
+0.012,
+"2646376"
+],
+[
+0.01,
+"2771132"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.27,
+0.0,
+0.0
+],
+"score": 4.1
 },
 {
 "arxiv": "2612.14766",
@@ -3828,8 +3884,8 @@
 {
 "arxiv": "2612.14556",
 "section": "cross",
-"recid": "",
-"src": "arXiv source",
+"recid": "3240492",
+"src": "INSPIRE",
 "nref": 41,
 "title": "Pseudoscalar Systems below 2.6 GeV from Lattice QCD with $N_f=1$ Strange Quarks",
 "authors": [
@@ -4164,7 +4220,7 @@
 "2817040"
 ],
 [
-0.017,
+0.018,
 "2762216"
 ]
 ],
@@ -4755,62 +4811,6 @@
 0.0
 ],
 "score": 0.7
-},
-{
-"arxiv": "2612.15414",
-"section": "cross",
-"recid": "3240392",
-"src": "INSPIRE",
-"nref": 62,
-"title": "Hyperons, trapped neutrinos and the fate of quark cores in isentropic proto-neutron stars",
-"authors": [
-"J. P. Carlomagno",
-"G. A. Contrera",
-"A. G. Grunfeld"
-],
-"abstract": "We study hot isentropic hybrid stars with a color-superconducting quark core and a hyperonic hadronic mantle. Quark matter is described by a nonlocal chiral quark model with scalar, vector and diquark interactions, and hadronic matter by the DD2 density dependent relativistic mean-field model extended with hyperons and the $φ$ meson. A scan of quark couplings and bag pressure in cold matter shows that the transition chemical potential controls the quark-core size, while the quark couplings set the maximum mass. We select two sets with the same quark phase and $M_{\\max}\\simeq 2.06\\, M_\\odot$ that deconfine before (set A) and after (set B) the hyperon onset, and study them at $s/n_B=1-5$, with trapped neutrinos ($Y_l=0.4$) and in neutrino-free matter. The mixed phase joining the isentropes has ends at different temperatures: matter heats up as it deconfines at low entropy and cools down at high entropy. At finite entropy the sets become similar: trapped neutrinos lower the transition density and suppress hyperons, whereas temperature populates them, giving about 10\\% or more hyperons at the transition for $s/n_B\\gtrsim 3$. In neutrino-free matter at low entropy, hyperons delay the deconfinement of set B to the end of the stellar sequence. The deconfinement onset mass grows with entropy, while the maximum mass of the hybrid branch stays at $2.0-2.2$ $M_\\odot$; twin-like configurations appear for set A at high entropy in neutrino-free matter and, with a purely nucleonic hadronic phase, also with trapped neutrinos and for set B. Following a proto-neutron star at fixed baryonic mass, the quark core present at birth is erased during deleptonization: for set A it reappears as the star cools, whereas for set B hyperons prevent this over a range of masses. Neither set shows a delayed collapse to a black hole.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-],
-[
-0.0,
-"824906"
-]
-],
-"topE": [
-[
-0.012,
-"2646376"
-],
-[
-0.01,
-"2771132"
-],
-[
-0.008,
-"3191566"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.03,
-0.0,
-0.0
-],
-"score": 0.5
 },
 {
 "arxiv": "2606.24699",
