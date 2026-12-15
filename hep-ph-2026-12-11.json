@@ -1390,6 +1390,63 @@
 "score": 10.9
 },
 {
+"arxiv": "2610.11091",
+"section": "replacement",
+"recid": "3212877",
+"src": "INSPIRE",
+"nref": 127,
+"title": "Systematic Uncertainties in Ultralight Boson Constraints from Superradiance",
+"authors": [
+"P. S. Aswathi",
+"Ling Sun"
+],
+"abstract": "Ultralight bosons are well-motivated candidates for physics beyond the Standard Model and may constitute part or all of the dark matter. Black-hole superradiance provides a powerful means of probing these particles through their gravitational interaction with rotating black holes. This mechanism has motivated a growing body of constraints from electromagnetic measurements of black-hole spins and, more recently, gravitational-wave observations. Gravitational-wave probes draw on several distinct signatures: the spins of merging binary black holes, gravitational radiation emitted by boson clouds, and potential imprints of cloud-induced changes to binary dynamics. The interpretation of these probes depends on method-specific astrophysical and theoretical assumptions, including black hole formation, natal spin, age, accretion history, population priors, and boson self-interactions. In this paper, we review the principal electromagnetic and gravitational-wave constraints derived from black-hole superradiance, with particular emphasis on their underlying assumptions and systematic uncertainties. The distinct observational signatures and systematic uncertainties of these approaches offer complementary perspectives on the viability of ultralight-boson models. In particular, their overlapping coverage around boson masses of $10^{-13}$-$10^{-12}$ eV makes this region particularly informative for comparing constraints, with attention to the assumptions underlying each result.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.017,
+"1941263"
+],
+[
+0.011,
+"2686856"
+],
+[
+0.009,
+"2663002"
+]
+],
+"topE": [
+[
+0.18,
+"2669622"
+],
+[
+0.116,
+"2915943"
+],
+[
+0.098,
+"3170445"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [
+"dark matter"
+],
+"watch": [],
+"parts": [
+0.0,
+0.05,
+0.51,
+0.0,
+0.13
+],
+"score": 10.5
+},
+{
 "arxiv": "2612.17302",
 "section": "new",
 "recid": "3241157",
@@ -1465,63 +1522,6 @@
 0.13
 ],
 "score": 10.4
-},
-{
-"arxiv": "2610.11091",
-"section": "replacement",
-"recid": "3212877",
-"src": "INSPIRE",
-"nref": 127,
-"title": "Systematic Uncertainties in Ultralight Boson Constraints from Superradiance",
-"authors": [
-"P. S. Aswathi",
-"Ling Sun"
-],
-"abstract": "Ultralight bosons are well-motivated candidates for physics beyond the Standard Model and may constitute part or all of the dark matter. Black-hole superradiance provides a powerful means of probing these particles through their gravitational interaction with rotating black holes. This mechanism has motivated a growing body of constraints from electromagnetic measurements of black-hole spins and, more recently, gravitational-wave observations. Gravitational-wave probes draw on several distinct signatures: the spins of merging binary black holes, gravitational radiation emitted by boson clouds, and potential imprints of cloud-induced changes to binary dynamics. The interpretation of these probes depends on method-specific astrophysical and theoretical assumptions, including black hole formation, natal spin, age, accretion history, population priors, and boson self-interactions. In this paper, we review the principal electromagnetic and gravitational-wave constraints derived from black-hole superradiance, with particular emphasis on their underlying assumptions and systematic uncertainties. The distinct observational signatures and systematic uncertainties of these approaches offer complementary perspectives on the viability of ultralight-boson models. In particular, their overlapping coverage around boson masses of $10^{-13}$-$10^{-12}$ eV makes this region particularly informative for comparing constraints, with attention to the assumptions underlying each result.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.016,
-"1941263"
-],
-[
-0.011,
-"2686856"
-],
-[
-0.008,
-"2663002"
-]
-],
-"topE": [
-[
-0.171,
-"2669622"
-],
-[
-0.108,
-"2915943"
-],
-[
-0.098,
-"3170445"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [
-"dark matter"
-],
-"watch": [],
-"parts": [
-0.0,
-0.05,
-0.49,
-0.0,
-0.13
-],
-"score": 10.0
 },
 {
 "arxiv": "2612.15708",
@@ -4871,7 +4871,7 @@
 "authors": [
 "Tao-Ran Hu"
 ],
-"abstract": "We examine the implementation of $P$-wave two-body subsystems (isobars) in the infinite-volume unitary approach and its consequences for the analytic continuation of three-body amplitudes. For a helicity-independent isobar propagator constructed from a pure $P$-wave self-energy, unitarity requires the decay vertices in the one-particle-exchange (OPE) kernel to reproduce the same two-body discontinuity. Using a fixed nominal isobar mass to define the longitudinal polarization vectors in these vertices generally violates this requirement when the isobar is moving and the pair invariant mass differs from the nominal mass. The mismatch changes the strength of the longitudinal discontinuity when the isobar's two constituents have equal masses, and also its threshold behavior when their masses differ. Defining the polarization vectors with the actual pair invariant mass $\\sqrtσ$ restores the matching but introduces a singularity at $σ=0$. We show how an established energy-dependent cutoff on the spectator momentum, with its endpoint fixed at the two-body threshold in the $σ$ plane, allows these polarization vectors to be used along contours that avoid $σ=0$ and provides a cleaner domain for analytic continuation. A numerical comparison in the $πρ$ system illustrates the contour restrictions of fixed-cutoff prescriptions and the improvement obtained with the moving endpoint. Changing the cutoff modifies the integral equation, requiring a consistent refit for quantitative applications. Branch points associated with unstable isobars remain, and OPE singularities still require appropriate contour deformations.",
+"abstract": "In the infinite-volume unitary approach to three-body scattering, a vector isobar samples a range of invariant masses as the spectator momentum varies. We show how the choice of mass in its longitudinal polarization vector affects both unitarity and analytic continuation. For a helicity-independent propagator with a pure $P$-wave self-energy, the decay vertices in the one-particle-exchange kernel must reproduce the same two-body discontinuity for all three helicities. If the polarization vector is defined with the nominal mass $M$, this condition fails for a moving pair of invariant mass $\\sqrtσ\\ne M$. For equal constituent masses, the longitudinal cut has the wrong normalization. For unequal masses, its leading threshold behavior can change from $k^3$ to $k$, where $k$ is the relative momentum in the pair rest frame. Using $\\sqrtσ$ in place of $M$ restores the required discontinuity but makes the polarization vector singular at $σ=0$. In the $πρ$ system, we show where a fixed spectator contour encounters this singularity during analytic continuation. We avoid it by varying the spectator-momentum cutoff with energy so that the integration ends at the two-body threshold. The complex $πρ$ branch point remains, and one-particle-exchange singularities may still require contour deformations. Changing the cutoff also requires a refit of the short-range interaction for quantitative applications.",
 "citR": [],
 "citE": [],
 "topR": [
@@ -5366,13 +5366,13 @@
 "section": "new",
 "recid": "3241122",
 "src": "INSPIRE",
-"nref": 52,
+"nref": 67,
 "title": "AutoPhysicist-T: An Evidence-Guided Agentic Workflow for Theoretical Physics",
 "authors": [
 "Xun Chen",
 "Stefano Nicotri"
 ],
-"abstract": "We present \\AutoPhysicist{}, a large language model (LLM)-based workflow designed to make the evidence behind theoretical physics claims traceable from the research question to the manuscript. Starting from a \\TeX{} source package, a PDF, or an arXiv identifier, it builds a literature context through bounded retrieval from arXiv and INSPIRE-HEP. It records the research question, assumptions, closest applicable prior work, and the minimum evidence required to assess the proposed contribution. Its 25 stages cover research planning, derivation, data acquisition and computation where applicable, evidence synthesis, manuscript preparation, and review. The workflow retains source materials, intermediate artifacts, and execution records. Evidence Synthesis links proposed claims to the material examined and results obtained, identifying outstanding checks. Depending on the evidence, the output may be a paper draft, an exploratory manuscript, or a research report. For completed runs, Final Report summarizes deliverables, support for retained claims, and open questions. The application supports interactive operation, automatic progression under a budget, and bounded recovery from selected technical failures. We evaluated the workflow in two end-to-end case studies in holographic QCD, on baryon-number susceptibilities and longitudinal vector-meson modes. Each run produced an exploratory report documenting the checks performed, the conclusions they support, and remaining open questions. Scientific output quality depends on the model, available sources, and checks performed. Model-assisted reviews document the basis for their conclusions but do not replace independent scientific assessment. The software is licensed under the GNU General Public License, version~3 or later.",
+"abstract": "We present \\AutoPhysicist{}, a large language model (LLM)-based workflow for theoretical physics designed to make the evidence behind each claim traceable from the research question to the manuscript. Starting from a paper or an arXiv identifier, it proceeds through 25 stages in five phases: source, idea, data and derivation, program and evidence, and manuscript. Once a question is chosen, a Research Contract records the question, its assumptions, and the evidence needed to assess the proposed contribution. Before drafting, Evidence Synthesis compares the results obtained with these requirements. This comparison informs the scope of the manuscript, and a Final Report lists the checks that remain open. The application records which materials each request supplied, which passages were retrieved, which programs ran and what they produced, and the files delivered at each stage. It runs locally, calls OpenAI-compatible model APIs, and executes calculations in Python. Three runs based on two papers in holographic QCD completed all 25 stages. Given only a paper, each run chose its own research question. The runs obtained analytical and numerical values of a baryon-number susceptibility ratio agreeing to within \\(4\\times10^{-9}\\), a quasinormal-mode frequency that differs from a published value but was later reproduced by two independent methods, and a lattice-gas example in which additive fits matching three low-order charge cumulants and the critical point underestimate the critical amplitude by over \\(42\\%\\). Their records show a claim narrowed when a decisive check was missing, a failed benchmark that prevented the planned dynamical calculations, and model-assisted reviews that caught one overstatement but missed an incorrect inference. The source code is publicly available.",
 "citR": [],
 "citE": [],
 "topR": [
