@@ -332,8 +332,8 @@
 {
 "arxiv": "2612.21720",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242797",
+"src": "INSPIRE",
 "nref": 47,
 "title": "Scalar Dark Matter via Higgs and Stückelberg Portals",
 "authors": [
@@ -467,8 +467,8 @@
 {
 "arxiv": "2612.22709",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242972",
+"src": "INSPIRE",
 "nref": 101,
 "title": "Probing High-Frequency Gravitational Waves in Large Underground Experiments",
 "authors": [
@@ -500,11 +500,11 @@
 ],
 "topE": [
 [
-0.183,
+0.181,
 "2920754"
 ],
 [
-0.182,
+0.181,
 "2861411"
 ],
 [
@@ -770,6 +770,64 @@
 "score": 26.5
 },
 {
+"arxiv": "2612.22066",
+"section": "new",
+"recid": "3242821",
+"src": "INSPIRE",
+"nref": 49,
+"title": "CP-odd Observables from Subleading Majorana Mass Effects in Neutrino Oscillations",
+"authors": [
+"Nicholas J. Benoit",
+"Takuya Morozumi",
+"Tomoharu Tahara"
+],
+"abstract": "Neutrino oscillations provide clear evidence that neutrinos are massive and mixed particles. In the standard quantum-mechanical description, oscillations arise from an interference among mass eigenstates and successfully account for existing data. However, within this single-particle framework, the Majorana phases of the leptonic mixing matrix do not appear in vacuum oscillation probabilities. This naturally raises the question of whether a quantum field theoretical treatment of Majorana neutrinos can lead to observable effects of Majorana phases. In this work, we study neutrino oscillations in a quantum field theoretical framework that explicitly incorporates the Bogoliubov structure induced by the Majorana mass term. In our study of the one-flavor case, we found that the time evolution of a neutrino state includes lepton-number-violating pair components generated from the vacuum, which give extra contributions to the oscillation probability. These effects disappear in the ultra-relativistic limit, but become relevant at order (m/E)^2 in non-relativistic regime. We extend the one-flavor formulation to the realistic three-flavor case and show that flavor mixing together with lepton-number violation opens additional pair-creation channels and generates new interference effects. We then identify time-dependent CP-odd asymmetries associated with these pair components. Our results show that these asymmetries depend explicitly on the Majorana phases, including their signs, providing a new probe of CP-violation originated from Majorana nature of neutrinos beyond the conventional oscillation framework.",
+"citR": [],
+"citE": [
+"3193100"
+],
+"topR": [
+[
+0.034,
+"731108"
+],
+[
+0.02,
+"793723"
+],
+[
+0.017,
+"1220579"
+]
+],
+"topE": [
+[
+0.062,
+"3148101"
+],
+[
+0.048,
+"3083722"
+],
+[
+0.043,
+"2874212"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.45,
+0.1,
+0.18,
+0.0,
+0.07
+],
+"score": 22.1
+},
+{
 "arxiv": "2605.04150",
 "section": "replacement",
 "recid": "3152378",
@@ -832,6 +890,121 @@
 "score": 19.9
 },
 {
+"arxiv": "2612.22567",
+"section": "new",
+"recid": "3242921",
+"src": "INSPIRE",
+"nref": 147,
+"title": "The Georgi-Machacek model in a left-right gauge theory",
+"authors": [
+"Xiaokang Du",
+"Zhuang Li",
+"Yusi Pan",
+"Fei Wang"
+],
+"abstract": "We propose to discuss a realization of the Georgi-Machacek (GM) type extension of the left-right (LR) symmetric model, in which the aligned vacuum expectation values of a real $SU(2)_L \\times SU(2)_R$ bitriplet can reach tens of GeV without spoiling $ρ\\approx 1$ at tree level. In the presence of the bitriplet and a light self-dual bidoublet, a tree-level custodial-preserving part of the left-right symmetric scalar potential can be constructed, which can give an aligned local minimum for both of them. We calculate the one-loop threshold correction from heavy gauge bosons to the difference between the triplet mass-squared parameters. The bitriplet current allows $W_R^\\pm$ to decay into $H_5^{\\pm\\pm}H_5^\\mp$. In the $W^\\pm W^\\pm W^\\mp Z$ final state, the same-sign $WW$ and $WZ$ invariant masses peak near the quintuplet mass. For the benchmark inputs, the cross section for this cascade summed over both $W_R$ charges is 31.9 fb at a 100 TeV proton collider. Mu3e Phase I and nEXO can test the lepton benchmark through $μ\\to 3e$ and ${}^{136}\\mathrm{Xe}$ neutrinoless double beta decay, respectively.",
+"citR": [],
+"citE": [
+"3193100"
+],
+"topR": [
+[
+0.014,
+"3094526"
+],
+[
+0.011,
+"1249404"
+],
+[
+0.01,
+"1686334"
+]
+],
+"topE": [
+[
+0.064,
+"2031580"
+],
+[
+0.055,
+"3128103"
+],
+[
+0.054,
+"2183252"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.45,
+0.04,
+0.18,
+0.0,
+0.0
+],
+"score": 19.8
+},
+{
+"arxiv": "2612.21824",
+"section": "new",
+"recid": "3242784",
+"src": "INSPIRE",
+"nref": 33,
+"title": "Cosmological, Leptogenesis, and Collider Phases of the Neutrinophilic Two-Higgs-Doublet Model",
+"authors": [
+"J. Mtskerashvili"
+],
+"abstract": "In this paper, we work in the framework where neutrinos are Dirac fermions whose masses arise from a second Higgs doublet with an induced vacuum expectation value ($\\vp$). We map the full dial of the scalar masses $M = 100-1000$ GeV and find: (i) Planck excludes vacua below a few eV through late kinetic recoupling of $ν_R$, except for $M \\gtrsim1$ TeV; (ii) the thermalized plateau sits at $\\Neff\\simeq 0.18-0.22$, above the value $0.14$ obtained for instantaneous decoupling with the ideal-gas entropy degrees of freedom $g_{*s}=106.75$, because kinetic decoupling completes only at $T\\simeq M/10$ and the interacting equation of state keeps $g_{*s}$ below its ideal-gas value, which strengthens existing exclusion claims for the thermal Dirac-leptogenesis variants; (iii) a ``triple point'' (a region where three independent probes overlap) at $\\vp\\sim 1$ MeV, $M\\lesssim165$ GeV where our model is simultaneously Simons Observatory (SO)-visible ($\\Neff \\simeq 0.085$), displaced at colliders ($cτ_{H^\\pm}\\simeq 1$ cm), and leptogenesis-protected ($>98\\%$ asymmetry survival at the benchmark point); and (iv) an irreducible mixing-induced decay channel that caps $cτ_{H^\\pm}$ at the cm scale, excluding heavy-stable-charged-particle signatures throughout. Combining SO with BBN determinations of $N_{\\rm eff}$ disfavors the entire thermalized plateau at 95\\% CL, leaving $\\vp \\gtrsim 0.4-1.4$ MeV (mass dependent) as the surviving vacuum range, exactly the triple-point region, where Drell-Yan pair production (identical at LO to left-smuon pairs) results in $\\gtrsim10^4$ double displaced-vertex candidates at the HL-LHC before selection efficiencies.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.048,
+"1755250"
+],
+[
+0.036,
+"2627241"
+],
+[
+0.028,
+"1941263"
+]
+],
+"topE": [
+[
+0.189,
+"1839565"
+],
+[
+0.144,
+"2664596"
+],
+[
+0.128,
+"1508494"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [
+"mass arise"
+],
+"watch": [],
+"parts": [
+0.0,
+0.15,
+0.54,
+0.0,
+0.68
+],
+"score": 19.3
+},
+{
 "arxiv": "2612.20496",
 "section": "new",
 "recid": "3242429",
@@ -889,62 +1062,6 @@
 0.0
 ],
 "score": 18.8
-},
-{
-"arxiv": "2612.21824",
-"section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 33,
-"title": "Cosmological, Leptogenesis, and Collider Phases of the Neutrinophilic Two-Higgs-Doublet Model",
-"authors": [
-"J. Mtskerashvili"
-],
-"abstract": "In this paper, we work in the framework where neutrinos are Dirac fermions whose masses arise from a second Higgs doublet with an induced vacuum expectation value ($\\vp$). We map the full dial of the scalar masses $M = 100-1000$ GeV and find: (i) Planck excludes vacua below a few eV through late kinetic recoupling of $ν_R$, except for $M \\gtrsim1$ TeV; (ii) the thermalized plateau sits at $\\Neff\\simeq 0.18-0.22$, above the value $0.14$ obtained for instantaneous decoupling with the ideal-gas entropy degrees of freedom $g_{*s}=106.75$, because kinetic decoupling completes only at $T\\simeq M/10$ and the interacting equation of state keeps $g_{*s}$ below its ideal-gas value, which strengthens existing exclusion claims for the thermal Dirac-leptogenesis variants; (iii) a ``triple point'' (a region where three independent probes overlap) at $\\vp\\sim 1$ MeV, $M\\lesssim165$ GeV where our model is simultaneously Simons Observatory (SO)-visible ($\\Neff \\simeq 0.085$), displaced at colliders ($cτ_{H^\\pm}\\simeq 1$ cm), and leptogenesis-protected ($>98\\%$ asymmetry survival at the benchmark point); and (iv) an irreducible mixing-induced decay channel that caps $cτ_{H^\\pm}$ at the cm scale, excluding heavy-stable-charged-particle signatures throughout. Combining SO with BBN determinations of $N_{\\rm eff}$ disfavors the entire thermalized plateau at 95\\% CL, leaving $\\vp \\gtrsim 0.4-1.4$ MeV (mass dependent) as the surviving vacuum range, exactly the triple-point region, where Drell-Yan pair production (identical at LO to left-smuon pairs) results in $\\gtrsim10^4$ double displaced-vertex candidates at the HL-LHC before selection efficiencies.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.036,
-"1755250"
-],
-[
-0.022,
-"2627241"
-],
-[
-0.017,
-"1941263"
-]
-],
-"topE": [
-[
-0.193,
-"1839565"
-],
-[
-0.132,
-"2664596"
-],
-[
-0.131,
-"1508494"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [
-"mass arise"
-],
-"watch": [],
-"parts": [
-0.0,
-0.1,
-0.55,
-0.0,
-0.68
-],
-"score": 18.2
 },
 {
 "arxiv": "2609.27472",
@@ -1008,10 +1125,67 @@
 "score": 17.9
 },
 {
+"arxiv": "2612.21733",
+"section": "new",
+"recid": "3242801",
+"src": "INSPIRE",
+"nref": 16,
+"title": "Production of $f_2 (1270)$ meson in $e^+ e^-$ annihilation",
+"authors": [
+"A. I. Milstein",
+"A. S. Rudenko"
+],
+"abstract": "Using experimental data on the cross section of the process $e^+ e^- \\to e^+ e^- f_2(1270)$, we analyze the cross section for $f_2(1270)$ meson production in $e^+ e^-$ annihilation. We obtain predictions for the cross section of the $f_2(1270)$ meson production in the peak, as well as for the charge asymmetry arising in the angular distribution of the produced pions due to the interference between the $C$-odd amplitude of $e^+ e^- \\to γ^* \\to π^+ π^-$ and the $C$-even amplitude of $e^+ e^- \\to f_2(1270) \\to π^+ π^-$. Our predictions demonstrate that observing the manifestation of the $f_2(1270)$ meson in $e^+ e^-$ annihilation is a feasible experimental task.",
+"citR": [],
+"citE": [
+"3193100"
+],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+],
+[
+0.0,
+"824906"
+]
+],
+"topE": [
+[
+0.029,
+"3227657"
+],
+[
+0.028,
+"3214449"
+],
+[
+0.025,
+"3206672"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.45,
+0.0,
+0.08,
+0.0,
+0.0
+],
+"score": 17.0
+},
+{
 "arxiv": "2612.21661",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242779",
+"src": "INSPIRE",
 "nref": 28,
 "title": "A Renormalizable Link Between Dark Matter and the Quark-Antiquark Asymmetry",
 "authors": [
@@ -1133,9 +1307,9 @@
 {
 "arxiv": "2612.21851",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 46,
+"recid": "3242807",
+"src": "INSPIRE",
+"nref": 47,
 "title": "Solar Capture versus Direct Detection with a Light Mediator",
 "authors": [
 "Gaurav Tomar"
@@ -1188,62 +1362,6 @@
 0.7
 ],
 "score": 13.2
-},
-{
-"arxiv": "2212.00282",
-"section": "replacement",
-"recid": "2606534",
-"src": "INSPIRE",
-"nref": 52,
-"title": "Democratic parameterization of quarks within 331 model",
-"authors": [
-"Rena Ciftci",
-"Abbas Kenan Ciftci",
-"Oleg Popov"
-],
-"abstract": "A democratic parameterization is introduced for $SU(3)_C\\otimes SU(3)_L\\otimes U(1)_X$ extension of the Standard Model, which is inspired by $SU(6)$ symmetry. In the novel scenario, all Cabibbo-Kobayashi-Maskawa mixing angles and quark masses, nine observable quantities in total, are predicted within 1$-$3 standard deviations of the experimental values with a minimum number of input parameters. The present work provides thorough numerical analysis and correlations between input parameters and predicted quantities. $χ^2\\approx 0.67$ with $\\forallσ<0.61$ corresponds to the best global fit benchmark point. The benefits of the new parameterization and future prospects are discussed as well. In addition, we present a four-scale framework driven by successive \\(O(3)\\to O(2)\\to \\mathcal{S}_4\\) soft breakings to explain the departure from flavor democracy and the subsequent generation of quark masses.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.075,
-"731108"
-],
-[
-0.01,
-"1854224"
-],
-[
-0.009,
-"1755250"
-]
-],
-"topE": [
-[
-0.15,
-"3132089"
-],
-[
-0.135,
-"1960293"
-],
-[
-0.131,
-"2732707"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.19,
-0.43,
-0.0,
-0.0
-],
-"score": 12.2
 },
 {
 "arxiv": "2605.22696",
@@ -1308,8 +1426,8 @@
 {
 "arxiv": "2612.21844",
 "section": "cross",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242806",
+"src": "INSPIRE",
 "nref": 48,
 "title": "Viscous Dissipation of Gravitational Waves from Cosmic Strings",
 "authors": [
@@ -1482,44 +1600,46 @@
 "score": 11.2
 },
 {
-"arxiv": "2612.22038",
-"section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 12,
-"title": "Supersymmetry from 1980 to 2000",
+"arxiv": "2212.00282",
+"section": "replacement",
+"recid": "2606534",
+"src": "INSPIRE",
+"nref": 62,
+"title": "Democratic parameterization of quarks within 331 model",
 "authors": [
-"Riccardo Barbieri"
+"Rena Ciftci",
+"Abbas Kenan Ciftci",
+"Oleg Popov"
 ],
-"abstract": "A synthetic description of the development of supersymmetry in the context of particle physics from 1980 to the year 2000, with a suspended conclusion.",
+"abstract": "A democratic parameterization is introduced for $SU(3)_C\\otimes SU(3)_L\\otimes U(1)_X$ extension of the Standard Model, which is inspired by $SU(6)$ symmetry. In the novel scenario, all Cabibbo-Kobayashi-Maskawa mixing angles and quark masses, nine observable quantities in total, are predicted within 1$-$3 standard deviations of the experimental values with a minimum number of input parameters. The present work provides thorough numerical analysis and correlations between input parameters and predicted quantities. $χ^2\\approx 0.67$ with $\\forallσ<0.61$ corresponds to the best global fit benchmark point. The benefits of the new parameterization and future prospects are discussed as well. In addition, we present a four-scale framework driven by successive \\(O(3)\\to O(2)\\to \\mathcal{S}_4\\) soft breakings to explain the departure from flavor democracy and the subsequent generation of quark masses.",
 "citR": [],
 "citE": [],
 "topR": [
 [
-0.058,
-"1655573"
+0.068,
+"731108"
 ],
 [
-0.03,
-"1394206"
+0.004,
+"2794409"
 ],
 [
-0.026,
-"2614919"
+0.004,
+"3094526"
 ]
 ],
 "topE": [
 [
-0.116,
-"2744388"
+0.137,
+"3132089"
 ],
 [
-0.086,
-"3190103"
+0.119,
+"2732707"
 ],
 [
-0.056,
-"875754"
+0.115,
+"1960293"
 ]
 ],
 "isme": false,
@@ -1529,11 +1649,11 @@
 "parts": [
 0.0,
 0.17,
-0.33,
+0.39,
 0.0,
 0.0
 ],
-"score": 10.0
+"score": 11.0
 },
 {
 "arxiv": "2612.20926",
@@ -1592,6 +1712,60 @@
 0.18,
 0.0,
 0.25
+],
+"score": 9.8
+},
+{
+"arxiv": "2612.22038",
+"section": "new",
+"recid": "3242820",
+"src": "INSPIRE",
+"nref": 12,
+"title": "Supersymmetry from 1980 to 2000",
+"authors": [
+"Riccardo Barbieri"
+],
+"abstract": "A synthetic description of the development of supersymmetry in the context of particle physics from 1980 to the year 2000, with a suspended conclusion.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.057,
+"1655573"
+],
+[
+0.03,
+"1394206"
+],
+[
+0.025,
+"2614919"
+]
+],
+"topE": [
+[
+0.114,
+"2744388"
+],
+[
+0.084,
+"3190103"
+],
+[
+0.055,
+"875754"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.16,
+0.33,
+0.0,
+0.0
 ],
 "score": 9.8
 },
@@ -1777,9 +1951,9 @@
 {
 "arxiv": "2612.22651",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 86,
+"recid": "3242909",
+"src": "INSPIRE",
+"nref": 90,
 "title": "Direct Detection of Light Dark Matter via Nitrogen-Vacancy Spin Transitions",
 "authors": [
 "Kai Ma"
@@ -1789,29 +1963,29 @@
 "citE": [],
 "topR": [
 [
-0.033,
+0.031,
 "3130296"
 ],
 [
-0.033,
+0.031,
 "2856850"
 ],
 [
-0.022,
+0.021,
 "2751074"
 ]
 ],
 "topE": [
 [
-0.05,
+0.048,
 "2795517"
 ],
 [
-0.05,
+0.047,
 "2772591"
 ],
 [
-0.049,
+0.047,
 "3097570"
 ]
 ],
@@ -1824,12 +1998,12 @@
 "watch": [],
 "parts": [
 0.0,
-0.11,
+0.1,
 0.14,
 0.0,
 0.31
 ],
-"score": 8.5
+"score": 8.2
 },
 {
 "arxiv": "2612.19775",
@@ -1888,6 +2062,62 @@
 0.13
 ],
 "score": 8.2
+},
+{
+"arxiv": "2612.00178",
+"section": "replacement",
+"recid": "3236212",
+"src": "INSPIRE",
+"nref": 27,
+"title": "Compact Multiloop Amplitudes from Schwinger-Parameter Geometry",
+"authors": [
+"Yingxuan Xu"
+],
+"abstract": "The simplicity of scattering amplitudes is lost when they are expressed in terms of individual Feynman integrals. We show that this simplicity can be preserved in Schwinger's parametrization, where different Feynman diagrams form a common geometric space. Gauge invariance, ultraviolet and infrared singularities, and causality can thus be understood from its geometry. By eliminating the need to solve individual Feynman integrals, this representation turns otherwise intractable multiloop amplitude calculations into routine numerical computations. We demonstrate its power by calculating two-loop top-Yukawa and Higgs self-coupling contributions to Higgs-pair and triple-Higgs production with exact masses in the physical scattering region, requiring only seconds and minutes, respectively, on a personal laptop.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.016,
+"1365306"
+],
+[
+0.012,
+"793723"
+],
+[
+0.0,
+"926166"
+]
+],
+"topE": [
+[
+0.028,
+"2008902"
+],
+[
+0.023,
+"2914121"
+],
+[
+0.02,
+"2921177"
+]
+],
+"isme": false,
+"coauthors": [
+"Xu, Yong"
+],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.04,
+0.08,
+0.5,
+0.0
+],
+"score": 7.5
 },
 {
 "arxiv": "2612.19246",
@@ -2056,61 +2286,6 @@
 "score": 7.2
 },
 {
-"arxiv": "2608.07467",
-"section": "replacement",
-"recid": "3188545",
-"src": "INSPIRE",
-"nref": 31,
-"title": "Quantum de Sitter and Analytically Continued Chern Simons Theory",
-"authors": [
-"Stephon Alexander",
-"Kenneth Blakey"
-],
-"abstract": "We give a Lefschetz thimble definition of the Chern--Simons--Kodama wavefunctional in Lorentzian self-dual gravity with positive cosmological constant. By complexifying the connection and choosing the Lefschetz thimble attached to the self-dual de~Sitter saddle, Witten's analytic continuation of Chern--Simons theory replaces the real contour, on which the defining integral is at best conditionally convergent, by an absolutely convergent integration cycle and yields a controlled semiclassical expansion. The relevant integrand is the full holomorphic exponential $e^{I}$, with $I=κY_{\\rm CS}+(\\text{source})$, and the steepest descent flow is governed by the Morse function $h=\\operatorname{Re} I$. In the homogeneous isotropic de Sitter reduction, the construction reproduces the Hartle--Hawking Airy wavefunction. In the Bianchi~IX truncation, we take the Lefschetz thimble attached to the expanding de~Sitter saddle (the contracting branch defines a conjugate Lefschetz thimble); within this sector, the symmetric configuration is the only critical point for $Λ>0$. The corresponding Lefschetz thimble contains one trace direction with the FRW Airy structure and two anisotropic shear directions that are real-Gaussian damped at leading quadratic order. This gives a finite Bianchi~IX wavefunction which, to leading order, is the FRW Airy factor multiplied by a real anisotropy Gaussian. Thus, the Airy behavior is not an artifact of the one-dimensional minisuperspace reduction, but the leading form of the wavefunction on the Lefschetz thimble. We also discuss how the Lefschetz thimble prescription interfaces with Lorentzian reality conditions.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.075,
-"531364"
-],
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-]
-],
-"topE": [
-[
-0.038,
-"1863157"
-],
-[
-0.028,
-"1615480"
-],
-[
-0.022,
-"2946768"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.18,
-0.11,
-0.0,
-0.0
-],
-"score": 7.2
-},
-{
 "arxiv": "2612.05577",
 "section": "replacement",
 "recid": "3237499",
@@ -2170,8 +2345,8 @@
 {
 "arxiv": "2612.21663",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242775",
+"src": "INSPIRE",
 "nref": 67,
 "title": "Consistent Multi-Field Thermal Resummation I: From Partial Dressing to Two-Loop CJT",
 "authors": [
@@ -2218,6 +2393,61 @@
 0.0,
 0.02,
 0.43,
+0.0,
+0.0
+],
+"score": 7.0
+},
+{
+"arxiv": "2608.07467",
+"section": "replacement",
+"recid": "3188545",
+"src": "INSPIRE",
+"nref": 30,
+"title": "Quantum de Sitter and Analytically Continued Chern Simons Theory",
+"authors": [
+"Stephon Alexander",
+"Kenneth Blakey"
+],
+"abstract": "We give a Lefschetz thimble definition of the Chern--Simons--Kodama wavefunctional in Lorentzian self-dual gravity with positive cosmological constant. By complexifying the connection and choosing the Lefschetz thimble attached to the self-dual de~Sitter saddle, Witten's analytic continuation of Chern--Simons theory replaces the real contour, on which the defining integral is at best conditionally convergent, by an absolutely convergent integration cycle and yields a controlled semiclassical expansion. The relevant integrand is the full holomorphic exponential $e^{I}$, with $I=κY_{\\rm CS}+(\\text{source})$, and the steepest descent flow is governed by the Morse function $h=\\operatorname{Re} I$. In the homogeneous isotropic de Sitter reduction, the construction reproduces the Hartle--Hawking Airy wavefunction. In the Bianchi~IX truncation, we take the Lefschetz thimble attached to the expanding de~Sitter saddle (the contracting branch defines a conjugate Lefschetz thimble); within this sector, the symmetric configuration is the only critical point for $Λ>0$. The corresponding Lefschetz thimble contains one trace direction with the FRW Airy structure and two anisotropic shear directions that are real-Gaussian damped at leading quadratic order. This gives a finite Bianchi~IX wavefunction which, to leading order, is the FRW Airy factor multiplied by a real anisotropy Gaussian. Thus, the Airy behavior is not an artifact of the one-dimensional minisuperspace reduction, but the leading form of the wavefunction on the Lefschetz thimble. We also discuss how the Lefschetz thimble prescription interfaces with Lorentzian reality conditions.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.074,
+"531364"
+],
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+]
+],
+"topE": [
+[
+0.037,
+"1863157"
+],
+[
+0.027,
+"1615480"
+],
+[
+0.021,
+"2946768"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.18,
+0.11,
 0.0,
 0.0
 ],
@@ -2396,62 +2626,6 @@
 "score": 6.3
 },
 {
-"arxiv": "2612.22066",
-"section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 42,
-"title": "CP-odd Observables from Subleading Majorana Mass Effects in Neutrino Oscillations",
-"authors": [
-"Nicholas J. Benoit",
-"Takuya Morozumi",
-"Tomoharu Tahara"
-],
-"abstract": "Neutrino oscillations provide clear evidence that neutrinos are massive and mixed particles. In the standard quantum-mechanical description, oscillations arise from an interference among mass eigenstates and successfully account for existing data. However, within this single-particle framework, the Majorana phases of the leptonic mixing matrix do not appear in vacuum oscillation probabilities. This naturally raises the question of whether a quantum field theoretical treatment of Majorana neutrinos can lead to observable effects of Majorana phases. In this work, we study neutrino oscillations in a quantum field theoretical framework that explicitly incorporates the Bogoliubov structure induced by the Majorana mass term. In our study of the one-flavor case, we found that the time evolution of a neutrino state includes lepton-number-violating pair components generated from the vacuum, which give extra contributions to the oscillation probability. These effects disappear in the ultra-relativistic limit, but become relevant at order (m/E)^2 in non-relativistic regime. We extend the one-flavor formulation to the realistic three-flavor case and show that flavor mixing together with lepton-number violation opens additional pair-creation channels and generates new interference effects. We then identify time-dependent CP-odd asymmetries associated with these pair components. Our results show that these asymmetries depend explicitly on the Majorana phases, including their signs, providing a new probe of CP-violation originated from Majorana nature of neutrinos beyond the conventional oscillation framework.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.033,
-"731108"
-],
-[
-0.02,
-"793723"
-],
-[
-0.017,
-"1220579"
-]
-],
-"topE": [
-[
-0.061,
-"3148101"
-],
-[
-0.047,
-"3083722"
-],
-[
-0.043,
-"2874212"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.1,
-0.17,
-0.0,
-0.07
-],
-"score": 6.2
-},
-{
 "arxiv": "2612.21071",
 "section": "cross",
 "recid": "3242510",
@@ -2467,7 +2641,7 @@
 "Ralf M. Konietzka",
 "Christopher S. Reynolds",
 "Toby Wallage",
-"Alessandro Pecca",
+"Alessandro Peca",
 "Florian Pacaud"
 ],
 "abstract": "Axion-like particles (ALPs) are hypothetical pseudoscalar particles with potentially important implications for fundamental physics and dark matter (DM). Photon-ALP interactions can induce spectral modulations as X-rays propagate through the magnetized intracluster medium (ICM). The absence of such distortions in deep $Chandra$/Grating observations of bright cluster-hosted active galactic nuclei (AGN) has set the current tightest constraints on the photon-ALP coupling $g_\\mathrm{aγ}$ for very-light ALPs (masses $m_\\mathrm{a}<{10}^{-12} \\ \\mathrm{eV}$). With its improved collecting area and spectral resolution, $NewAthena$ is positioned to extend searches for ALPs beyond current capabilities. We investigate the sensitivity of $NewAthena$/X-IFU to photon-ALP interactions using a simulated $200 \\ \\mathrm{ks}$ observation of NGC 1275, the central AGN of the Perseus cluster. We consider four prescriptions for the ICM magnetic field: two literature cell-based models and two novel prescriptions based on a magnetohydrodynamic (MHD) simulation of an idealized cluster merger (at both pre-merger and post-merger stages). From nondetections of ALP-induced spectral distortions, we find that all photon-ALP strengths $g_\\mathrm{aγ} > (2.0 - 2.5)\\times10^{-13} \\ {\\mathrm{GeV}}^{-1}$ for the cell-based models and $g_\\mathrm{aγ} > 4.0\\times 10^{-13} \\ {\\mathrm{GeV}}^{-1}$ for the MHD models will be excluded for masses $m_\\mathrm{a} \\leq 10^{-12} \\ \\mathrm{eV}$ at the 99.7% level, exceeding the current best bounds from $Chandra$/Grating observations. The MHD models suggest that ALPs are sensitive to non-Gaussianities in the ICM magnetic field. We also motivate future searches for very-light ALPs with several cluster-hosted AGN, with possible implications for ALP DM.",
@@ -2810,6 +2984,61 @@
 "score": 5.7
 },
 {
+"arxiv": "2612.22868",
+"section": "cross",
+"recid": "3242948",
+"src": "INSPIRE",
+"nref": 65,
+"title": "Massive Spectator Loops in the Primordial Tensor Spectrum",
+"authors": [
+"Hassan Firouzjahi",
+"Haidar Sheikhahmadi"
+],
+"abstract": "We study the one-loop corrections to the primordial gravitational-wave power spectrum induced by a massive spectator field during inflation. Approximating the inflationary background by an exact de Sitter spacetime, we employ dimensional regularization and the perturbative in-in formalism to calculate the loop corrections for arbitrary values of the spectator field mass \\(m\\). Using a Green function method, we develop an analytical approach to evaluate the nested in-in integrals associated with the cubic interaction Hamiltonian. The secular growth present in the individual cubic and quartic contributions cancels in their bare sum at fixed regulated dimension. We compute the contribution of local curvature counterterms to the tensor spectrum and use it to absorb the remaining time-independent ultraviolet pole at fixed renormalized Hubble rate. The resulting renormalized spectrum freezes on superhorizon scales, with a finite mass-dependent shift in its amplitude in the chosen subtraction prescription. In the heavy-mass limit, \\(m\\gg H\\), the direct contributions of order \\(m^4/M_P^4\\) cancel at fixed Hubble rate \\(H\\), leaving a correction of order \\(m^2H^2/M_P^4\\), up to a logarithmic dependence. We independently reproduce this result from the one-loop effective action, identifying the leading heavy-mass contribution with the renormalization of Newton's constant.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.018,
+"2039411"
+],
+[
+0.009,
+"2663002"
+],
+[
+0.007,
+"2826987"
+]
+],
+"topE": [
+[
+0.092,
+"2743646"
+],
+[
+0.047,
+"3177342"
+],
+[
+0.035,
+"2033551"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.05,
+0.26,
+0.0,
+0.0
+],
+"score": 5.5
+},
+{
 "arxiv": "2612.19508",
 "section": "new",
 "recid": "3242306",
@@ -2866,8 +3095,8 @@
 {
 "arxiv": "2612.21878",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242816",
+"src": "INSPIRE",
 "nref": 88,
 "title": "Unveiling the $331$ structure from $E_6$",
 "authors": [
@@ -2881,29 +3110,29 @@
 "citE": [],
 "topR": [
 [
-0.022,
+0.021,
 "731108"
-],
-[
-0.012,
-"1655573"
 ],
 [
 0.009,
 "2794409"
+],
+[
+0.0,
+"926166"
 ]
 ],
 "topE": [
 [
-0.073,
+0.079,
 "1960293"
 ],
 [
-0.063,
+0.06,
 "3132089"
 ],
 [
-0.057,
+0.055,
 "2972391"
 ]
 ],
@@ -2914,17 +3143,17 @@
 "parts": [
 0.0,
 0.06,
-0.21,
+0.23,
 0.0,
 0.0
 ],
-"score": 5.0
+"score": 5.1
 },
 {
 "arxiv": "2612.22927",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242944",
+"src": "INSPIRE",
 "nref": 69,
 "title": "The high-energy SMEFT fit",
 "authors": [
@@ -2978,67 +3207,11 @@
 "score": 5.0
 },
 {
-"arxiv": "2612.00178",
-"section": "replacement",
-"recid": "3236212",
-"src": "INSPIRE",
-"nref": 3,
-"title": "Compact Multiloop Amplitudes from Schwinger-Parameter Geometry",
-"authors": [
-"Yingxuan Xu"
-],
-"abstract": "The simplicity of scattering amplitudes is lost when they are expressed in terms of individual Feynman integrals. We show that this simplicity can be preserved in Schwinger's parametrization, where different Feynman diagrams form a common geometric space. Gauge invariance, ultraviolet and infrared singularities, and causality can thus be understood from its geometry. By eliminating the need to solve individual Feynman integrals, this representation turns otherwise intractable multiloop amplitude calculations into routine numerical computations. We demonstrate its power by calculating two-loop top-Yukawa and Higgs self-coupling contributions to Higgs-pair and triple-Higgs production with exact masses in the physical scattering region, requiring only seconds and minutes, respectively, on a personal laptop.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-],
-[
-0.0,
-"824906"
-]
-],
-"topE": [
-[
-0.0,
-"913031"
-],
-[
-0.0,
-"881902"
-],
-[
-0.0,
-"877394"
-]
-],
-"isme": false,
-"coauthors": [
-"Xu, Yong"
-],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.5,
-0.0
-],
-"score": 5.0
-},
-{
 "arxiv": "2612.22228",
 "section": "cross",
-"recid": "",
-"src": "arXiv source",
-"nref": 72,
+"recid": "3242861",
+"src": "INSPIRE",
+"nref": 73,
 "title": "Neutrino decay in cosmology: full solution and constraints",
 "authors": [
 "Steen Hannestad",
@@ -3482,61 +3655,6 @@
 "score": 4.3
 },
 {
-"arxiv": "2612.22874",
-"section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 10,
-"title": "Revisiting Quark Yukawa Couplings with Exact Magnitude Democracy",
-"authors": [
-"Sean Fraser",
-"Max Hyman"
-],
-"abstract": "In the Standard Model, quarks obtain mass through their Yukawa couplings to the Higgs field, but in the weak basis the interaction strengths are not unique. In the well-studied model where all Yukawa couplings for a given type of quark have equal magnitudes but different phases, we provide a complete numerical investigation of the parameter space. This is accomplished through an astute choice of parameterization that leads to an efficient analysis, without relying on any specific ansatz or approximation.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-],
-[
-0.0,
-"824906"
-]
-],
-"topE": [
-[
-0.097,
-"3174530"
-],
-[
-0.0,
-"913031"
-],
-[
-0.0,
-"881902"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.28,
-0.0,
-0.0
-],
-"score": 4.2
-},
-{
 "arxiv": "2612.19769",
 "section": "cross",
 "recid": "3242385",
@@ -3591,6 +3709,61 @@
 0.0
 ],
 "score": 4.2
+},
+{
+"arxiv": "2612.22874",
+"section": "new",
+"recid": "3242973",
+"src": "INSPIRE",
+"nref": 10,
+"title": "Revisiting Quark Yukawa Couplings with Exact Magnitude Democracy",
+"authors": [
+"Sean Fraser",
+"Max Hyman"
+],
+"abstract": "In the Standard Model, quarks obtain mass through their Yukawa couplings to the Higgs field, but in the weak basis the interaction strengths are not unique. In the well-studied model where all Yukawa couplings for a given type of quark have equal magnitudes but different phases, we provide a complete numerical investigation of the parameter space. This is accomplished through an astute choice of parameterization that leads to an efficient analysis, without relying on any specific ansatz or approximation.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+],
+[
+0.0,
+"824906"
+]
+],
+"topE": [
+[
+0.092,
+"3174530"
+],
+[
+0.0,
+"913031"
+],
+[
+0.0,
+"881902"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.26,
+0.0,
+0.0
+],
+"score": 3.9
 },
 {
 "arxiv": "2606.27363",
@@ -3824,7 +3997,7 @@
 "section": "replacement",
 "recid": "3181598",
 "src": "INSPIRE",
-"nref": 78,
+"nref": 81,
 "title": "Large deviations for halos and voids: beyond perturbative non-gaussianities",
 "authors": [
 "Martin Teuscher",
@@ -3838,7 +4011,7 @@
 "citE": [],
 "topR": [
 [
-0.019,
+0.018,
 "1941263"
 ],
 [
@@ -3852,16 +4025,16 @@
 ],
 "topE": [
 [
+0.026,
+"3087115"
+],
+[
 0.025,
 "2749056"
 ],
 [
 0.017,
 "2840581"
-],
-[
-0.016,
-"2737356"
 ]
 ],
 "isme": false,
@@ -3934,45 +4107,47 @@
 "score": 3.7
 },
 {
-"arxiv": "2612.22868",
-"section": "cross",
-"recid": "",
-"src": "arXiv source",
-"nref": 65,
-"title": "Massive Spectator Loops in the Primordial Tensor Spectrum",
+"arxiv": "2612.21624",
+"section": "new",
+"recid": "3242791",
+"src": "INSPIRE",
+"nref": 58,
+"title": "Hidden-charm molecular pentaquarks: Effects of $a_0(980)$ and $a_1(1260)$ exchanges on binding and strong decays",
 "authors": [
-"Hassan Firouzjahi",
-"Haidar Sheikhahmadi"
+"Hardik Rathod",
+"Ajay Kumar Rai"
 ],
-"abstract": "We study the one-loop corrections to the primordial gravitational-wave power spectrum induced by a massive spectator field during inflation. Approximating the inflationary background by an exact de Sitter spacetime, we employ dimensional regularization and the perturbative in-in formalism to calculate the loop corrections for arbitrary values of the spectator field mass \\(m\\). Using a Green function method, we develop an analytical approach to evaluate the nested in-in integrals associated with the cubic interaction Hamiltonian. The secular growth present in the individual cubic and quartic contributions cancels in their bare sum at fixed regulated dimension. We compute the contribution of local curvature counterterms to the tensor spectrum and use it to absorb the remaining time-independent ultraviolet pole at fixed renormalized Hubble rate. The resulting renormalized spectrum freezes on superhorizon scales, with a finite mass-dependent shift in its amplitude in the chosen subtraction prescription. In the heavy-mass limit, \\(m\\gg H\\), the direct contributions of order \\(m^4/M_P^4\\) cancel at fixed Hubble rate \\(H\\), leaving a correction of order \\(m^2H^2/M_P^4\\), up to a logarithmic dependence. We independently reproduce this result from the one-loop effective action, identifying the leading heavy-mass contribution with the renormalization of Newton's constant.",
+"abstract": "We investigate the mass spectra and strong decay properties of hidden-charm pentaquarks within the hadronic molecular picture. The masses and binding energies of the $\\bar D^{(*)}Σ_c^{(*)}$ and $\\bar D^{(*)}Λ_c$ systems are calculated using the one-boson-exchange (OBE) model in their allowed isospin sectors $I=1/2$ and $I=3/2$. The conventional meson-exchange interaction is extended by incorporating the isovector scalar $a_0(980)$ and axial-vector $a_1(1260)$ mesons. Both monopole and dipole vertex form factors are employed to examine the sensitivity of molecular binding to different regularization prescriptions, with the axial-vector exchange included in the dipole scheme. The cutoff parameters are constrained by the experimental mass of the $P_c(4312)$ state. By solving the Schrödinger equation, we obtain several molecular bound-state candidates. Subsequently, the strong decay widths of these states are investigated within the quark-interchange model, considering the allowed two-body hidden-charm and open-charm decay channels. The predicted masses and binding energies serve as inputs for the decay calculations. The combined analysis of mass spectra and strong decay properties provides further insight into the molecular interpretation of the observed hidden-charm pentaquark states and offers guidance for the experimental search for their possible molecular partners.",
 "citR": [],
-"citE": [],
+"citE": [
+"2817040"
+],
 "topR": [
 [
-0.018,
-"2039411"
+0.004,
+"3184726"
 ],
 [
-0.009,
-"2663002"
+0.004,
+"2690106"
 ],
 [
-0.007,
-"2826987"
+0.003,
+"2860896"
 ]
 ],
 "topE": [
 [
-0.047,
-"3177342"
+0.026,
+"2817040"
 ],
 [
-0.032,
-"2743646"
+0.02,
+"3193100"
 ],
 [
-0.024,
-"2737356"
+0.019,
+"3074282"
 ]
 ],
 "isme": false,
@@ -3980,9 +4155,9 @@
 "topics": [],
 "watch": [],
 "parts": [
-0.0,
-0.05,
-0.14,
+0.06,
+0.01,
+0.07,
 0.0,
 0.0
 ],
@@ -4047,126 +4222,11 @@
 "score": 3.5
 },
 {
-"arxiv": "2606.04805",
-"section": "replacement",
-"recid": "3165003",
-"src": "INSPIRE",
-"nref": 49,
-"title": "Probing Nucleon Spin Structure with a Polarized Gamma Beam from Compton Backscattering at FCC-ee",
-"authors": [
-"A. C. Canbay",
-"S. Sultansoy",
-"F. Zimmermann"
-],
-"abstract": "We present the kinematic and optical design of a high-energy polarized gamma-ray facility based on Compton backscattering off the FCC-ee electron beams in the $Z$, $WW$, $ZH$ and $t\\bar{t}$ modes, with the conversion point in the full-energy booster to avoid dedicated interaction-point optics. Saturating the safe kinematic parameter $κ=4.35$ in each mode fixes the laser wavelength and yields photons up to $ω_{\\max}=148$ GeV. Two modes are considered: parasitic running on the 0.1 s top-up flat-tops ($f_{\\rm CBS}=10^{-8}$ per bunch crossing, cumulative electron loss $3\\times10^{-6}$ per cycle) and, as the baseline, dedicated extended-flat-top fills in the idle windows between top-up cycles ($f_{\\rm CBS}=10^{-7}$, limited by one hadronic interaction per bunch crossing). The collider luminosity is unaffected in both, with microjoule-level pulse energies. The Compton-edge band is selected event by event from the photon energy reconstructed from the hadronic final state, $E_γ=\\sum p_z$, in a hermetic target detector; for the unpolarized booster beam the polarization transfer limits the band-averaged circular polarization to $|\\langle S_2\\rangle|=0.90$. We project the sensitivity to the polarized gluon distribution $Δg(x)$ via open-charm photoproduction $γp \\to c\\bar{c}X$ on a polarized NH$_3$ target, including next-to-leading-order QCD corrections via $K$-factors and propagating polarized-PDF uncertainties through 100 NNPDFpol2.0 replicas. The projected total precision is $δ(Δg/g)_{\\rm tot}\\simeq 1.8$--$3.0\\times 10^{-2}$, a factor of 4-7 below the total uncertainty of the most precise existing direct measurement (HERMES), at four $\\langle x\\rangle$ values in the medium-$x$ region $0.07\\leq x\\leq 0.19$. The facility would set the dominant constraint on $Δg$ in this region, complementary to the low-$x$ reach of the Electron-Ion Collider.",
-"citR": [],
-"citE": [
-"2817040"
-],
-"topR": [
-[
-0.005,
-"3184726"
-],
-[
-0.004,
-"2690106"
-],
-[
-0.004,
-"2860896"
-]
-],
-"topE": [
-[
-0.023,
-"2864372"
-],
-[
-0.019,
-"2048400"
-],
-[
-0.019,
-"3141748"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.06,
-0.02,
-0.07,
-0.0,
-0.0
-],
-"score": 3.5
-},
-{
-"arxiv": "2612.21624",
-"section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 58,
-"title": "Hidden-charm molecular pentaquarks: Effects of $a_0(980)$ and $a_1(1260)$ exchanges on binding and strong decays",
-"authors": [
-"Hardik Rathod",
-"Ajay Kumar Rai"
-],
-"abstract": "We investigate the mass spectra and strong decay properties of hidden-charm pentaquarks within the hadronic molecular picture. The masses and binding energies of the $\\bar D^{(*)}Σ_c^{(*)}$ and $\\bar D^{(*)}Λ_c$ systems are calculated using the one-boson-exchange (OBE) model in their allowed isospin sectors $I=1/2$ and $I=3/2$. The conventional meson-exchange interaction is extended by incorporating the isovector scalar $a_0(980)$ and axial-vector $a_1(1260)$ mesons. Both monopole and dipole vertex form factors are employed to examine the sensitivity of molecular binding to different regularization prescriptions, with the axial-vector exchange included in the dipole scheme. The cutoff parameters are constrained by the experimental mass of the $P_c(4312)$ state. By solving the Schrödinger equation, we obtain several molecular bound-state candidates. Subsequently, the strong decay widths of these states are investigated within the quark-interchange model, considering the allowed two-body hidden-charm and open-charm decay channels. The predicted masses and binding energies serve as inputs for the decay calculations. The combined analysis of mass spectra and strong decay properties provides further insight into the molecular interpretation of the observed hidden-charm pentaquark states and offers guidance for the experimental search for their possible molecular partners.",
-"citR": [],
-"citE": [
-"2817040"
-],
-"topR": [
-[
-0.005,
-"3184726"
-],
-[
-0.004,
-"2690106"
-],
-[
-0.004,
-"2860896"
-]
-],
-"topE": [
-[
-0.022,
-"3074282"
-],
-[
-0.02,
-"2817040"
-],
-[
-0.017,
-"3193100"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.06,
-0.02,
-0.06,
-0.0,
-0.0
-],
-"score": 3.4
-},
-{
 "arxiv": "2612.22809",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 127,
+"recid": "3242946",
+"src": "INSPIRE",
+"nref": 132,
 "title": "Is low-p_T, high-z quarkonium leptoproduction sensitive to TMDs or to GPDs?",
 "authors": [
 "Chris A. Flett",
@@ -4198,16 +4258,16 @@
 ],
 "topE": [
 [
-0.014,
+0.013,
 "2864372"
 ],
 [
-0.008,
-"2817040"
+0.007,
+"3206672"
 ],
 [
-0.008,
-"3206672"
+0.007,
+"2817040"
 ]
 ],
 "isme": false,
@@ -4272,6 +4332,64 @@
 0.0,
 0.03,
 0.16,
+0.0,
+0.0
+],
+"score": 3.3
+},
+{
+"arxiv": "2606.04805",
+"section": "replacement",
+"recid": "3165003",
+"src": "INSPIRE",
+"nref": 59,
+"title": "Probing Nucleon Spin Structure with a Polarized Gamma Beam from Compton Backscattering at FCC-ee",
+"authors": [
+"A. C. Canbay",
+"S. Sultansoy",
+"F. Zimmermann"
+],
+"abstract": "We present the kinematic and optical design of a high-energy polarized gamma-ray facility based on Compton backscattering off the FCC-ee electron beams in the $Z$, $WW$, $ZH$ and $t\\bar{t}$ modes, with the conversion point in the full-energy booster to avoid dedicated interaction-point optics. Saturating the safe kinematic parameter $κ=4.35$ in each mode fixes the laser wavelength and yields photons up to $ω_{\\max}=148$ GeV. Two modes are considered: parasitic running on the 0.1 s top-up flat-tops ($f_{\\rm CBS}=10^{-8}$ per bunch crossing, cumulative electron loss $3\\times10^{-6}$ per cycle) and, as the baseline, dedicated extended-flat-top fills in the idle windows between top-up cycles ($f_{\\rm CBS}=10^{-7}$, limited by one hadronic interaction per bunch crossing). The collider luminosity is unaffected in both, with microjoule-level pulse energies. The Compton-edge band is selected event by event from the photon energy reconstructed from the hadronic final state, $E_γ=\\sum p_z$, in a hermetic target detector; for the unpolarized booster beam the polarization transfer limits the band-averaged circular polarization to $|\\langle S_2\\rangle|=0.90$. We project the sensitivity to the polarized gluon distribution $Δg(x)$ via open-charm photoproduction $γp \\to c\\bar{c}X$ on a polarized NH$_3$ target, including next-to-leading-order QCD corrections via $K$-factors and propagating polarized-PDF uncertainties through 100 NNPDFpol2.0 replicas. The projected total precision is $δ(Δg/g)_{\\rm tot}\\simeq 1.8$--$3.0\\times 10^{-2}$, a factor of 4-7 below the total uncertainty of the most precise existing direct measurement (HERMES), at four $\\langle x\\rangle$ values in the medium-$x$ region $0.07\\leq x\\leq 0.19$. The facility would set the dominant constraint on $Δg$ in this region, complementary to the low-$x$ reach of the Electron-Ion Collider.",
+"citR": [],
+"citE": [
+"2817040"
+],
+"topR": [
+[
+0.004,
+"3184726"
+],
+[
+0.004,
+"2690106"
+],
+[
+0.003,
+"2860896"
+]
+],
+"topE": [
+[
+0.021,
+"2864372"
+],
+[
+0.017,
+"2048400"
+],
+[
+0.017,
+"3141748"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.06,
+0.01,
+0.06,
 0.0,
 0.0
 ],
@@ -4389,63 +4507,6 @@
 0.0
 ],
 "score": 3.2
-},
-{
-"arxiv": "2612.22567",
-"section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 145,
-"title": "The Georgi-Machacek model in a left-right gauge theory",
-"authors": [
-"Xiaokang Du",
-"Zhuang Li",
-"Yusi Pan",
-"Fei Wang"
-],
-"abstract": "We propose to discuss a realization of the Georgi-Machacek (GM) type extension of the left-right (LR) symmetric model, in which the aligned vacuum expectation values of a real $SU(2)_L \\times SU(2)_R$ bitriplet can reach tens of GeV without spoiling $ρ\\approx 1$ at tree level. In the presence of the bitriplet and a light self-dual bidoublet, a tree-level custodial-preserving part of the left-right symmetric scalar potential can be constructed, which can give an aligned local minimum for both of them. We calculate the one-loop threshold correction from heavy gauge bosons to the difference between the triplet mass-squared parameters. The bitriplet current allows $W_R^\\pm$ to decay into $H_5^{\\pm\\pm}H_5^\\mp$. In the $W^\\pm W^\\pm W^\\mp Z$ final state, the same-sign $WW$ and $WZ$ invariant masses peak near the quintuplet mass. For the benchmark inputs, the cross section for this cascade summed over both $W_R$ charges is 31.9 fb at a 100 TeV proton collider. Mu3e Phase I and nEXO can test the lepton benchmark through $μ\\to 3e$ and ${}^{136}\\mathrm{Xe}$ neutrinoless double beta decay, respectively.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.01,
-"3184726"
-],
-[
-0.008,
-"3094526"
-],
-[
-0.008,
-"1249404"
-]
-],
-"topE": [
-[
-0.049,
-"2031580"
-],
-[
-0.045,
-"3128103"
-],
-[
-0.039,
-"2183252"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.03,
-0.14,
-0.0,
-0.0
-],
-"score": 3.0
 },
 {
 "arxiv": "2512.21642",
@@ -4848,8 +4909,8 @@
 {
 "arxiv": "2612.22382",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242914",
+"src": "INSPIRE",
 "nref": 104,
 "title": "Polarization analysis of diboson events at the LHC in the SMEFT framework",
 "authors": [
@@ -4966,9 +5027,9 @@
 {
 "arxiv": "2612.21721",
 "section": "cross",
-"recid": "",
-"src": "arXiv source",
-"nref": 49,
+"recid": "3242781",
+"src": "INSPIRE",
+"nref": 50,
 "title": "Non-static mesonic screening masses in QCD at very high temperatures",
 "authors": [
 "Marco Cè",
@@ -4995,7 +5056,7 @@
 ],
 "topE": [
 [
-0.031,
+0.032,
 "2706040"
 ],
 [
@@ -5025,7 +5086,7 @@
 "section": "replacement",
 "recid": "3232199",
 "src": "INSPIRE",
-"nref": 55,
+"nref": 60,
 "title": "The Nambu--Jona-Lasinio model at isospin density in closed form: what a regularization can change",
 "authors": [
 "T. G. Khunjua"
@@ -5049,15 +5110,15 @@
 ],
 "topE": [
 [
-0.059,
+0.057,
 "3147506"
 ],
 [
-0.017,
+0.016,
 "3210992"
 ],
 [
-0.015,
+0.014,
 "3091093"
 ]
 ],
@@ -5068,11 +5129,11 @@
 "parts": [
 0.0,
 0.0,
-0.17,
+0.16,
 0.0,
 0.0
 ],
-"score": 2.5
+"score": 2.4
 },
 {
 "arxiv": "2607.24613",
@@ -5129,11 +5190,65 @@
 "score": 2.3
 },
 {
+"arxiv": "2612.21989",
+"section": "cross",
+"recid": "3242728",
+"src": "INSPIRE",
+"nref": 38,
+"title": "Harmonicity and the geodesic rule for topological defects",
+"authors": [
+"Nikolaos Kalogeropoulos"
+],
+"abstract": "We consider topological defects resulting from the bubble collisions and their subsequent slow mixing in quasi-equilibrium first-order phase transitions proceeding by bubble nucleation. We analyze field theories undegoing global symmetry breaking. We point out that the validity of the geodesic rule follows from the harmonicity of the field equations and its equivalent mean value property. We argue about the validity of the geodesic rule for global defects in finite temperature field theory by using optimal transportation. We comment on the the challenges arising in formulating and establishing a similar rule for defects formed from local/gauge ``symmetry breaking\".",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+],
+[
+0.0,
+"824906"
+]
+],
+"topE": [
+[
+0.052,
+"3147506"
+],
+[
+0.043,
+"2657746"
+],
+[
+0.038,
+"3167588"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.15,
+0.0,
+0.0
+],
+"score": 2.2
+},
+{
 "arxiv": "2612.04490",
 "section": "replacement",
 "recid": "3237343",
 "src": "INSPIRE",
-"nref": 59,
+"nref": 61,
 "title": "Matter Refraction Drives Slow Neutrino Flavor Instabilities in Supernovae",
 "authors": [
 "Damiano F. G. Fiorillo",
@@ -5158,11 +5273,11 @@
 ],
 "topE": [
 [
-0.015,
+0.014,
 "1421898"
 ],
 [
-0.014,
+0.013,
 "3083722"
 ],
 [
@@ -5470,9 +5585,9 @@
 {
 "arxiv": "2612.22882",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 44,
+"recid": "3242958",
+"src": "INSPIRE",
+"nref": 47,
 "title": "Corrections to the $B_{(s)}\\toπ(K)$ form factor $f_+(q^2)$ in light-cone sum rules at $\\mathcal{O}(α_s^2β_0)$",
 "authors": [
 "Aoife Bharucha",
@@ -5665,11 +5780,11 @@
 ],
 "topE": [
 [
-0.023,
+0.022,
 "2905773"
 ],
 [
-0.023,
+0.022,
 "2828803"
 ],
 [
@@ -5684,7 +5799,7 @@
 "parts": [
 0.0,
 0.02,
-0.07,
+0.06,
 0.0,
 0.0
 ],
@@ -5972,10 +6087,69 @@
 "score": 1.2
 },
 {
+"arxiv": "2612.22332",
+"section": "cross",
+"recid": "3242879",
+"src": "INSPIRE",
+"nref": 70,
+"title": "Atomic and astrophysical signatures of a dimension-six CPT-even Lorentz-violating photon operator",
+"authors": [
+"E. L. C. Cordeiro",
+"M. A. Anacleto",
+"A. A. Araújo Filho",
+"F. A. Brito",
+"J. M. O. Neto",
+"E. Passos"
+],
+"abstract": "We study a photon operator of dimension six that breaks Lorentz symmetry through a constant vector $u^μ$ and preserves the combined symmetry of charge conjugation, parity and time reversal (CPT). The two photon polarizations obey the same dispersion relation. For generic oblique propagation, one electric polarization tilts out of the plane normal to the wave vector. To first order in the coupling $g$, the signed angle between the group velocity and the wave vector equals minus twice this tilt. {For $|\\mathbf u|\\ne0$, the potential of a point charge acquires a contact term and two angular terms of ranks two and four, both proportional to $1/r^3$ at separation $r$.} {The ratio $τ=(u^0)^2/|\\mathbf u|^2$ fixes their relative weights. The contact term vanishes at $τ=3/5$ and the quadrupole changes sign at $τ=6/7$. At fixed $|\\mathbf u|$, the coefficient of rank four is independent of $τ$.} These moments govern the variation of the scattering cross section with beam orientation. Two combinations of hydrogen hyperfine levels isolate them separately. In the timelike rest frame, static charges obey Coulomb's law exactly, while positronium probes $g$ through virtual annihilation. For $g>0$ and conventional electron dispersion, photon survival along two Galactic directions gives $g^{-1/2}\\gtrsim1.2\\times10^{14}~\\mathrm{GeV}$ for every orientation of a lightlike vector normalized to $u^0=1$ in the Galactic observer frame. For a common coupling and to leading order in the relative boost between frames, this limits the quadrupole amplitude in hydrogen $2P_{3/2}$ to about $2.9\\times10^{-26}~\\mathrm{Hz}$. We obtain the spherical dispersion coefficients through rank four. Including GRB~221009A strengthens the timing bounds obtained by minimizing over the orientation of the preferred axis.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+],
+[
+0.0,
+"824906"
+]
+],
+"topE": [
+[
+0.028,
+"2789509"
+],
+[
+0.028,
+"2784382"
+],
+[
+0.019,
+"3164308"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.08,
+0.0,
+0.0
+],
+"score": 1.2
+},
+{
 "arxiv": "2612.22575",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242990",
+"src": "INSPIRE",
 "nref": 166,
 "title": "Three-loop hard matching coefficient for quasi-TMDs",
 "authors": [
@@ -6011,6 +6185,61 @@
 [
 0.015,
 "1688995"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.07,
+0.0,
+0.0
+],
+"score": 1.1
+},
+{
+"arxiv": "2612.22086",
+"section": "cross",
+"recid": "3242855",
+"src": "INSPIRE",
+"nref": 24,
+"title": "Precision Spectroscopy of Molecular Hydrogen Ions: Radiative Corrections beyond Atomic Scaling",
+"authors": [
+"Andrzej Czarnecki",
+"Mariusz Puchalski"
+],
+"abstract": "Nuclear-to-electron mass ratios can be determined precisely from molecular hydrogen ion spectra. Interpreting these spectra requires challenging quantum electrodynamics (QED) in the field of two nuclei. We determine the largest theoretical unknown, the nonlogarithmic one- and two-loop molecular contributions of order $mα^8$. For the five measured transitions, we estimate that the uncertainty from one- and two-loop radiative terms is reduced roughly 25-fold, to below the experimental uncertainties. Predictions for the H$_2^+$ $(v,N)=(1,0)\\to(3,2)$ and HD$^+$ $(0,3)\\to(9,3)$ transitions shift by $+204(41)$ and $+655(143)$ Hz, respectively. The latter shift exceeds the 450 Hz experimental uncertainty.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+],
+[
+0.0,
+"824906"
+]
+],
+"topE": [
+[
+0.026,
+"2933568"
+],
+[
+0.002,
+"3193100"
+],
+[
+0.0,
+"913031"
 ]
 ],
 "isme": false,
@@ -6268,120 +6497,6 @@
 "score": 1.0
 },
 {
-"arxiv": "2612.22086",
-"section": "cross",
-"recid": "",
-"src": "arXiv source",
-"nref": 54,
-"title": "Precision Spectroscopy of Molecular Hydrogen Ions: Radiative Corrections beyond Atomic Scaling",
-"authors": [
-"Andrzej Czarnecki",
-"Mariusz Puchalski"
-],
-"abstract": "Nuclear-to-electron mass ratios can be determined precisely from molecular hydrogen ion spectra. Interpreting these spectra requires challenging quantum electrodynamics (QED) in the field of two nuclei. We determine the largest theoretical unknown, the nonlogarithmic one- and two-loop molecular contributions of order $mα^8$. For the five measured transitions, we estimate that the uncertainty from one- and two-loop radiative terms is reduced roughly 25-fold, to below the experimental uncertainties. Predictions for the H$_2^+$ $(v,N)=(1,0)\\to(3,2)$ and HD$^+$ $(0,3)\\to(9,3)$ transitions shift by $+204(41)$ and $+655(143)$ Hz, respectively. The latter shift exceeds the 450 Hz experimental uncertainty.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-],
-[
-0.0,
-"824906"
-]
-],
-"topE": [
-[
-0.023,
-"2933568"
-],
-[
-0.001,
-"3193100"
-],
-[
-0.0,
-"913031"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.06,
-0.0,
-0.0
-],
-"score": 1.0
-},
-{
-"arxiv": "2612.22332",
-"section": "cross",
-"recid": "",
-"src": "arXiv source",
-"nref": 70,
-"title": "Atomic and astrophysical signatures of a dimension-six CPT-even Lorentz-violating photon operator",
-"authors": [
-"E. L. C. Cordeiro",
-"M. A. Anacleto",
-"A. A. Araújo Filho",
-"F. A. Brito",
-"J. M. O. Neto",
-"E. Passos"
-],
-"abstract": "We study a photon operator of dimension six that breaks Lorentz symmetry through a constant vector $u^μ$ and preserves the combined symmetry of charge conjugation, parity and time reversal (CPT). The two photon polarizations obey the same dispersion relation. For generic oblique propagation, one electric polarization tilts out of the plane normal to the wave vector. To first order in the coupling $g$, the signed angle between the group velocity and the wave vector equals minus twice this tilt. {For $|\\mathbf u|\\ne0$, the potential of a point charge acquires a contact term and two angular terms of ranks two and four, both proportional to $1/r^3$ at separation $r$.} {The ratio $τ=(u^0)^2/|\\mathbf u|^2$ fixes their relative weights. The contact term vanishes at $τ=3/5$ and the quadrupole changes sign at $τ=6/7$. At fixed $|\\mathbf u|$, the coefficient of rank four is independent of $τ$.} These moments govern the variation of the scattering cross section with beam orientation. Two combinations of hydrogen hyperfine levels isolate them separately. In the timelike rest frame, static charges obey Coulomb's law exactly, while positronium probes $g$ through virtual annihilation. For $g>0$ and conventional electron dispersion, photon survival along two Galactic directions gives $g^{-1/2}\\gtrsim1.2\\times10^{14}~\\mathrm{GeV}$ for every orientation of a lightlike vector normalized to $u^0=1$ in the Galactic observer frame. For a common coupling and to leading order in the relative boost between frames, this limits the quadrupole amplitude in hydrogen $2P_{3/2}$ to about $2.9\\times10^{-26}~\\mathrm{Hz}$. We obtain the spherical dispersion coefficients through rank four. Including GRB~221009A strengthens the timing bounds obtained by minimizing over the orientation of the preferred axis.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-],
-[
-0.0,
-"824906"
-]
-],
-"topE": [
-[
-0.023,
-"3164308"
-],
-[
-0.015,
-"2933568"
-],
-[
-0.004,
-"3193100"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.07,
-0.0,
-0.0
-],
-"score": 1.0
-},
-{
 "arxiv": "2608.28311",
 "section": "replacement",
 "recid": "3197334",
@@ -6606,9 +6721,9 @@
 {
 "arxiv": "2612.22707",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 55,
+"recid": "3242953",
+"src": "INSPIRE",
+"nref": 56,
 "title": "Higher-Order Corrections to the Thomas Precession and Breit Hamiltonian of a Spin-3/2 Particle with Magnetic Octupole Moment",
 "authors": [
 "U. D. Jentschura",
@@ -6637,7 +6752,7 @@
 "3076170"
 ],
 [
-0.021,
+0.02,
 "1863322"
 ],
 [
@@ -6661,9 +6776,9 @@
 {
 "arxiv": "2612.22928",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 78,
+"recid": "3242977",
+"src": "INSPIRE",
+"nref": 81,
 "title": "$N$-jettiness soft functions at N$^3$LO: the dipole contributions",
 "authors": [
 "Luca Buonocore",
@@ -6775,8 +6890,8 @@
 {
 "arxiv": "2612.22640",
 "section": "cross",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242916",
+"src": "INSPIRE",
 "nref": 17,
 "title": "Universal curvature response of confining strings",
 "authors": [
@@ -6937,8 +7052,8 @@
 {
 "arxiv": "2612.22533",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242900",
+"src": "INSPIRE",
 "nref": 65,
 "title": "One-loop leading-twist matching kernel for quasi and pseudo gluon GPDs for arbitrary Lorentz indices",
 "authors": [
@@ -7223,9 +7338,9 @@
 {
 "arxiv": "2612.22084",
 "section": "cross",
-"recid": "",
-"src": "arXiv source",
-"nref": 49,
+"recid": "3242840",
+"src": "INSPIRE",
+"nref": 50,
 "title": "Complete Two-Loop Binding Correction $B_{60}$ to the Lamb Shift in Hydrogen",
 "authors": [
 "Andrzej Czarnecki",
@@ -7392,7 +7507,7 @@
 "section": "replacement",
 "recid": "3181839",
 "src": "INSPIRE",
-"nref": 39,
+"nref": 20,
 "title": "The next-to-next-to-leading order BFKL eigenvalue at odd conformal spin in planar N=4 super Yang-Mills",
 "authors": [
 "Alex Prygarin",
@@ -7417,16 +7532,16 @@
 ],
 "topE": [
 [
-0.013,
-"1688995"
-],
-[
-0.012,
+0.014,
 "2817040"
 ],
 [
-0.011,
-"2030477"
+0.012,
+"1688995"
+],
+[
+0.005,
+"3193100"
 ]
 ],
 "isme": false,
@@ -7445,9 +7560,9 @@
 {
 "arxiv": "2612.22264",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 64,
+"recid": "3242856",
+"src": "INSPIRE",
+"nref": 70,
 "title": "Helicity Quasi Parton Distribution Functions in Covariant Quark Models",
 "authors": [
 "Holden Sullivan",
@@ -7476,7 +7591,7 @@
 "2817040"
 ],
 [
-0.01,
+0.009,
 "3193100"
 ],
 [
@@ -7496,6 +7611,61 @@
 0.0
 ],
 "score": 0.5
+},
+{
+"arxiv": "2612.22056",
+"section": "new",
+"recid": "3242818",
+"src": "INSPIRE",
+"nref": 90,
+"title": "An Approach to Time Reversal",
+"authors": [
+"E. Di Salvo",
+"Z. J. Ajaltouni"
+],
+"abstract": "We split the time reversal operator into the product of a linear and an anti-linear one, which presents some advantages in the study of time reversal. Moreover, we introduce a suitable correlator, in regard to which we prove a theorem for time reversal invariant processes. Successively, we extend the result to time reversal violation. Applications are shown, both in scattering or collision processes and in decays. In particular, an advantageous method for detecting possible TRV in some non-leptonic decays is suggested.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+],
+[
+0.0,
+"824906"
+]
+],
+"topE": [
+[
+0.007,
+"3174530"
+],
+[
+0.007,
+"1688995"
+],
+[
+0.007,
+"2832249"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.02,
+0.0,
+0.0
+],
+"score": 0.3
 },
 {
 "arxiv": "2606.23732",
@@ -7833,120 +8003,10 @@
 "score": 0.0
 },
 {
-"arxiv": "2612.21733",
-"section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 15,
-"title": "Production of $f_2 (1270)$ meson in $e^+ e^-$ annihilation",
-"authors": [
-"A. I. Milstein",
-"A. S. Rudenko"
-],
-"abstract": "Using experimental data on the cross section of the process $e^+ e^- \\to e^+ e^- f_2(1270)$, we analyze the cross section for $f_2(1270)$ meson production in $e^+ e^-$ annihilation. We obtain predictions for the cross section of the $f_2(1270)$ meson production in the peak, as well as for the charge asymmetry arising in the angular distribution of the produced pions due to the interference between the $C$-odd amplitude of $e^+ e^- \\to γ^* \\to π^+ π^-$ and the $C$-even amplitude of $e^+ e^- \\to f_2(1270) \\to π^+ π^-$. Our predictions demonstrate that observing the manifestation of the $f_2(1270)$ meson in $e^+ e^-$ annihilation is a feasible experimental task.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-],
-[
-0.0,
-"824906"
-]
-],
-"topE": [
-[
-0.0,
-"913031"
-],
-[
-0.0,
-"881902"
-],
-[
-0.0,
-"877394"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0
-},
-{
-"arxiv": "2612.22056",
-"section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 85,
-"title": "An Approach to Time Reversal",
-"authors": [
-"E. Di Salvo",
-"Z. J. Ajaltouni"
-],
-"abstract": "We split the time reversal operator into the product of a linear and an anti-linear one, which presents some advantages in the study of time reversal. Moreover, we introduce a suitable correlator, in regard to which we prove a theorem for time reversal invariant processes. Successively, we extend the result to time reversal violation. Applications are shown, both in scattering or collision processes and in decays. In particular, an advantageous method for detecting possible TRV in some non-leptonic decays is suggested.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-],
-[
-0.0,
-"824906"
-]
-],
-"topE": [
-[
-0.0,
-"913031"
-],
-[
-0.0,
-"881902"
-],
-[
-0.0,
-"877394"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0
-},
-{
 "arxiv": "2612.22268",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
+"recid": "3242857",
+"src": "INSPIRE",
 "nref": 38,
 "title": "From Instanton Fluctuations to High-Order Perturbation Theory in Three Dimensions",
 "authors": [
@@ -8005,9 +8065,9 @@
 {
 "arxiv": "2612.22572",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 11,
+"recid": "3242898",
+"src": "INSPIRE",
+"nref": 12,
 "title": "QCD at low energies: Dyson-Schwinger technique",
 "authors": [
 "Marco Frasca"
@@ -8057,65 +8117,11 @@
 "score": 0.0
 },
 {
-"arxiv": "2612.21989",
-"section": "cross",
-"recid": "",
-"src": "arXiv source",
-"nref": 38,
-"title": "Harmonicity and the geodesic rule for topological defects",
-"authors": [
-"Nikolaos Kalogeropoulos"
-],
-"abstract": "We consider topological defects resulting from the bubble collisions and their subsequent slow mixing in quasi-equilibrium first-order phase transitions proceeding by bubble nucleation. We analyze field theories undegoing global symmetry breaking. We point out that the validity of the geodesic rule follows from the harmonicity of the field equations and its equivalent mean value property. We argue about the validity of the geodesic rule for global defects in finite temperature field theory by using optimal transportation. We comment on the the challenges arising in formulating and establishing a similar rule for defects formed from local/gauge ``symmetry breaking\".",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-],
-[
-0.0,
-"824906"
-]
-],
-"topE": [
-[
-0.0,
-"913031"
-],
-[
-0.0,
-"881902"
-],
-[
-0.0,
-"877394"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.0,
-0.0,
-0.0
-],
-"score": 0.0
-},
-{
 "arxiv": "2612.22074",
 "section": "cross",
-"recid": "",
-"src": "arXiv source",
-"nref": 71,
+"recid": "3242824",
+"src": "INSPIRE",
+"nref": 76,
 "title": "Probing vorticity evolution in heavy-ion collisions with multi-strange hyperons",
 "authors": [
 "Dai-Neng Liu",
