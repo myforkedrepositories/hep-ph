@@ -13,12 +13,12 @@
 ],
 "abstract": "Light primordial black holes (PBHs) that evaporate before Big Bang Nucleosynthesis can produce purely gravitationally interacting dark matter (DM) through Hawking radiation and, if they rotate and the DM is bosonic, through superradiant instabilities that convert part of their spin into bound DM clouds. Previous studies of this interplay assumed a monochromatic PBH population, whereas realistic formation scenarios generically predict extended mass distributions. We go beyond this approximation by consistently evolving the masses, spins and superradiant clouds of lognormal and power law PBH populations together with the radiation bath and gravitational UV freeze-in, for both scalar and vector DM. We show that, at fixed peak mass and initial abundance, the monochromatic approximation can overestimate or underestimate the final DM abundance by several orders of magnitude. Extended populations tend to enhance DM production when their light or heavy tail lies in the superradiant window, but suppress it when the peak lies inside the window and part of the distribution falls outside it. As a result, the superradiant feature in the parameter space broadens and extends to lighter peak masses for wider distributions.",
 "citR": [
-"1832796",
-"1828504"
+"1828504",
+"1832796"
 ],
 "citE": [
-"3165453",
 "3137685",
+"3165453",
 "2893856",
 "2915943",
 "2872253",
@@ -96,14 +96,14 @@
 ],
 "abstract": "We investigate the electroweak phase transition (EWPT) in the $\\Z_2\\times\\Z_2$-symmetric I(2+1)HDM, which accommodates two stable dark matter (DM) candidates. Using dimensional reduction and the two-loop effective potential, we explore one- and two-step thermal histories in the neutral field space of the three doublets, accounting for theoretical and experimental constraints. A small mass splitting between the two inert families favours strongly first-order phase transitions through their simultaneous contributions to the thermal potential. However, the abundance-rescaled LZ direct-detection constraints exclude all such transitions in our initial scans, while resonantly enhanced DM annihilation increases the maximum transition strength only to approximately $0.7$. Enhanced conversion between the two DM components through sizeable dark-sector quartic couplings can reconcile strong transitions with direct-detection constraints. However, the rapid renormalisation group evolution of these couplings compromises perturbative reliability at scales relevant to the finite-temperature calculation. Our results highlight the tension between the sizeable scalar interactions required to trigger a strong first-order electroweak phase transition and the stringent DM direct detection constraints.",
 "citR": [
-"1686334",
-"1764733"
+"1764733",
+"1686334"
 ],
 "citE": [
 "3193100",
 "2037238",
-"2157970",
 "3165814",
+"2157970",
 "2039562",
 "1298995",
 "1307379"

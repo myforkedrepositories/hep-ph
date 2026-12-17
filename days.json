@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-17",
+  "page": "hep-ph-2026-12-17.html",
+  "built": "2026-12-17",
+  "code": "9ce8316673b1",
+  "nlist": 104,
+  "nrel": 26,
+  "top": [
+   {
+    "arxiv": "2612.25300",
+    "title": "Dark Matter and Leptogenesis in a Dynamical Scotogenic Linear and Inverse Seesaw Model",
+    "score": 70.8,
+    "section": "new"
+   },
+   {
+    "arxiv": "2510.08677",
+    "title": "Dark matter Simplified models in the Resonance Region",
+    "score": 59.2,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.27135",
+    "title": "Spin-discriminating prospects of Higgs portal dark matter at future muon colliders: Beyond the single-component WIMP scenario",
+    "score": 57.0,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "page": "hep-ph-2026-12-16.html",
-  "built": "2026-12-16",
+  "built": "2026-12-17",
   "code": "9ce8316673b1",
   "nlist": 98,
   "nrel": 26,
@@ -30,7 +58,7 @@
  {
   "date": "2026-12-15",
   "page": "hep-ph-2026-12-15.html",
-  "built": "2026-12-16",
+  "built": "2026-12-17",
   "code": "9ce8316673b1",
   "nlist": 145,
   "nrel": 27,
