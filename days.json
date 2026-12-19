@@ -2,35 +2,35 @@
  {
   "date": "2026-12-18",
   "page": "hep-ph-2026-12-18.html",
-  "built": "2026-12-18",
+  "built": "2026-12-19",
   "code": "9ce8316673b1",
   "nlist": 109,
-  "nrel": 27,
+  "nrel": 28,
   "top": [
    {
     "arxiv": "2612.29193",
     "title": "Yukawa-induced one-loop corrections to inflaton decay and its gravitational-wave background",
-    "score": 70.9,
+    "score": 71.6,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.28640",
+    "title": "TeV-Scale Right-Handed Neutrinos and Leptogenesis from Heavy Higgsino Dark Matter and High-Scale Inflaton",
+    "score": 67.1,
     "section": "new"
    },
    {
     "arxiv": "2609.31495",
     "title": "High-frequency gravitational waves from microscopic particle-graviton associated production in bubble collisions",
-    "score": 62.7,
+    "score": 62.1,
     "section": "replacement"
-   },
-   {
-    "arxiv": "2612.28640",
-    "title": "TeV-Scale Right-Handed Neutrinos and Leptogenesis from Heavy Higgsino Dark Matter and High-Scale Inflaton",
-    "score": 59.3,
-    "section": "new"
    }
   ]
  },
  {
   "date": "2026-12-17",
   "page": "hep-ph-2026-12-17.html",
-  "built": "2026-12-18",
+  "built": "2026-12-19",
   "code": "9ce8316673b1",
   "nlist": 104,
   "nrel": 28,
@@ -42,16 +42,16 @@
     "section": "new"
    },
    {
+    "arxiv": "2612.27135",
+    "title": "Spin-discriminating prospects of Higgs portal dark matter at future muon colliders: Beyond the single-component WIMP scenario",
+    "score": 66.8,
+    "section": "new"
+   },
+   {
     "arxiv": "2510.08677",
     "title": "Dark matter Simplified models in the Resonance Region",
     "score": 59.2,
     "section": "replacement"
-   },
-   {
-    "arxiv": "2612.27135",
-    "title": "Spin-discriminating prospects of Higgs portal dark matter at future muon colliders: Beyond the single-component WIMP scenario",
-    "score": 56.9,
-    "section": "new"
    }
   ]
  },
