@@ -18,14 +18,14 @@
 "citE": [
 "3145508",
 "3198665",
+"2966158",
 "2811333",
 "3113263",
 "3075243",
-"2966158",
 "2797744",
 "2957726",
-"2928725",
 "2960546",
+"2928725",
 "3196096",
 "2819739",
 "2840303",
@@ -1627,7 +1627,7 @@
 "section": "replacement",
 "recid": "3183181",
 "src": "INSPIRE",
-"nref": 86,
+"nref": 106,
 "title": "Direct constraints on the universal-coefficient $ν$SMEFT from heavy-neutrino searches at the LHC",
 "authors": [
 "Lucía Duarte",
@@ -1640,15 +1640,15 @@
 ],
 "topR": [
 [
-0.031,
+0.027,
 "1686334"
 ],
 [
-0.03,
+0.027,
 "3094526"
 ],
 [
-0.024,
+0.021,
 "1854224"
 ]
 ],
@@ -1658,11 +1658,11 @@
 "3073459"
 ],
 [
-0.122,
+0.144,
 "2751564"
 ],
 [
-0.098,
+0.086,
 "2665284"
 ]
 ],
@@ -1672,12 +1672,12 @@
 "watch": [],
 "parts": [
 0.06,
-0.1,
+0.09,
 0.42,
 0.0,
 0.07
 ],
-"score": 12.1
+"score": 11.7
 },
 {
 "arxiv": "2612.27343",
@@ -2621,7 +2621,7 @@
 "title": "Seeding the First Galaxies through Primordial Black Hole Clustering",
 "authors": [
 "Wei-Xiang Feng",
-"Florian Kühnel"
+"Florian Kuhnel"
 ],
 "abstract": "We study an effective mechanism by which stellar-mass primordial black holes (PBHs) assemble into massive seeds for the first galaxies, which naturally avoids the cosmic microwave background $μ$-distortion constraints associated with forming massive PBHs directly. Energy loss to the surrounding dark matter draws the PBHs towards the halo centre, where they form a dense cluster and can merge into a larger black hole. Our model shows how gas cooling accelerates this process, allowing massive seeds to form within tens of millions of years under favourable conditions. Subsequent accretion can grow these seeds into the massive early black holes revealed by the James Webb Space Telescope, connecting a population of small primordial objects with the emergence of the first galactic nuclei.",
 "citR": [],
@@ -3095,7 +3095,8 @@
 "title": "Origin of cosmological neutrino mass bounds II: the power of matter",
 "authors": [
 "T. Bertólez-Martínez",
-"I. Esteban. R. Hajjar",
+"I. Esteban",
+"R. Hajjar",
 "O. Mena",
 "J. Salvado"
 ],
@@ -5310,7 +5311,7 @@
 "authors": [
 "Tsuneo Suzuki"
 ],
-"abstract": "When the Yang Mills (YM) gauge field contains a line-like singularity of the Dirac type, non-Abelian Bianchi identity is broken and the violation (VNABI) $J_μ(x)$ is found to be equal to Abelian monopole currents $k_μ(x)$ satisfying Abelian conservation conditions. There arise magnetic $(U(1)_m)^3$ kinematical symmetries in $SU(2)$ YM. This note is to review how the YM mass gap is explained mainly on the basis of the works done by the author and his collaborators. In the lattice framework, there are various interesting results showing the finite mass gap. It is possible to prove the existence of the continuum limit with respect to VNABI Abelian monopoles in $SU(2)$ and $SU(3)$ when the block-spin renormalization group and additional smooth gauge fixings reducing lattice artifact monopoles are used. The monopole density $ρ$ and the coupling constants $f_i\\equiv F(i)$ of the infrared effective monopole action are originally a function of the lattice distance $a(β)$, the number of the blocking transformation $n$ and the lattice volume $V$, but they are found to show a clear scaling behavior, that is, $ρ(a(β),n,V)\\to ρ(b=na(β))$ and $f_i(a(β),n,V)\\to f_i(b=na(β))$. In $SU(2)$, $ρ(b)$ and $f_i(b)$ are independent of the additional gauge fixings adopted for suppressing lattice artifact monopoles. Energy-entropy arguments are found to work also in the YM theory when the monopole entropy is evaluated by means of the monopole-loop distribution data.",
+"abstract": "When the Yang Mills (YM) gauge field contains a line-like singularity of the Dirac type, non-Abelian Bianchi identity is broken and the violation (VNABI) $J_μ(x)$ is found to be equal to Abelian monopole currents $k_μ(x)$ satisfying Abelian conservation conditions. There arise magnetic $(U(1)_m)^3$ kinematical symmetries in $SU(2)$ YM. This note is to review compactly how the YM mass gap is explained on the basis of the works obtained by the author and his collaborators. In the lattice framework, there are various interesting results showing the finite mass gap. It is possible to prove the existence of the continuum limit with respect to VNABI Abelian monopoles in $SU(2)$ and $SU(3)$ when the block-spin renormalization group and additional smooth gauge fixings reducing lattice artifact monopoles are used. The monopole density $ρ$ and the coupling constants $f_i\\equiv F(i)$ of the infrared effective monopole action are originally a function of the lattice distance $a(β)$, the number of the blocking transformation $n$ and the lattice volume $V$, but they are found to show a clear scaling behavior, that is, $ρ(a(β),n,V)\\to ρ(b=na(β))$ and $f_i(a(β),n,V)\\to f_i(b=na(β))$. In $SU(2)$, $ρ(b)$ and $f_i(b)$ are independent of the additional gauge fixings adopted for suppressing lattice artifact monopoles. Energy-entropy arguments are found to work also in the YM theory when the monopole entropy is evaluated by means of the monopole-loop distribution data.",
 "citR": [],
 "citE": [],
 "topR": [
@@ -6319,7 +6320,7 @@
 "authors": [
 "M. Haddadi Moghaddam"
 ],
-"abstract": "We present the general exact solution of the resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken background, for arbitrary initial rapidity profiles (the fluid response is treated to linear order). Each mode is a combination of Kummer functions of $στ$, with coefficients from a closed-form Wronskian. At late times the solution approaches the attractor $b_y=c_\\infty(η)/τ$, $e_x=-c_\\infty'(η)/(στ^2)$, with $c_\\infty(η)$ given by Gamma-function ratios of the initial data, reached only for $τ\\gg1/σ\\approx43$ fm, beyond the plasma lifetime. The solution extends and generalizes the separable accelerating-expansion solution of arXiv:2002.09752, whose Maxwell part is this attractor, and the integer-mode solutions of arXiv:1911.05455; it also extends to $σ\\proptoτ^{-a}$ ($a<1$). Coupling the exact fields to the linearized fluid, we isolate the field-driven longitudinal acceleration. For realistic initial fields at RHIC and LHC we find $|Y-η|\\le2.3\\times10^{-5}$ and $λ-1=(3.8$-$5.3)\\times10^{-6}$ at $τ=1$ fm, $η=1$; a nonlinear Cauchy evolution shows that the large acceleration of the separable solution is carried by its initial longitudinal flow. At RHIC freeze-out the midrapidity $\\barΛ$-$Λ$ polarization splitting is 0.01-0.03% for $τ_{fo}=5$-10 fm, compatible with STAR, and 0.12% at 2.5 fm, 1.6-2.5$σ$ above the STAR value. The charge-odd directed-flow slope has the sign observed by STAR in peripheral collisions. For $τ_{fo}=5$-10 fm the splitting grows by a factor of 3-5 between $y=0$ and 3, whereas the separable profile gives a nearly flat splitting: a testable signature.",
+"abstract": "We present the general exact solution of the resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken background, for arbitrary initial rapidity profiles (the fluid response is treated to linear order). Each mode is a combination of Kummer functions of $στ$, with coefficients from a closed-form Wronskian. At late times the solution approaches the attractor $b_y=c_\\infty(η)/τ$, $e_x=-c_\\infty'(η)/(στ^2)$, with $c_\\infty(η)$ given by Gamma-function ratios of the initial data, reached only for $τ\\gg1/σ\\approx43$ fm, beyond the plasma lifetime. The solution extends and generalizes the separable accelerating-expansion solution of arXiv:2002.09752, whose Maxwell part has the same leading-term form as this attractor at late times, with the rapidity profile fixed by the initial conditions, and the integer-mode solutions of arXiv:1911.05455; it also extends to $σ\\proptoτ^{-a}$ ($a<1$). Coupling the exact fields to the linearized fluid, we isolate the field-driven longitudinal acceleration. For realistic initial fields at RHIC and LHC we find $|Y-η|\\le2.3\\times10^{-5}$ and $λ-1=(3.8$-$5.3)\\times10^{-6}$ at $τ=1$ fm, $η=1$; a nonlinear Cauchy evolution shows that, in this setup, the large rapidity deviation $Y-η$ of the separable solution comes mainly from the initial fluid state. At RHIC freeze-out the midrapidity $\\barΛ$-$Λ$ polarization splitting is 0.01-0.03% for $τ_{fo}=5$-10 fm, compatible with STAR, and 0.12% at 2.5 fm, 1.6-2.5$σ$ above the STAR value. The charge-odd directed-flow slope has the sign observed by STAR in peripheral collisions. For $τ_{fo}=5$-10 fm the splitting grows by a factor of 3-5 between $y=0$ and 3, whereas the separable profile gives a nearly flat splitting: a testable signature.",
 "citR": [],
 "citE": [],
 "topR": [
