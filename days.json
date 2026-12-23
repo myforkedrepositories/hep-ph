@@ -1,8 +1,64 @@
 [
  {
+  "date": "2026-12-23",
+  "page": "hep-ph-2026-12-23.html",
+  "built": "2026-12-23",
+  "code": "9ce8316673b1",
+  "nlist": 111,
+  "nrel": 30,
+  "top": [
+   {
+    "arxiv": "2605.27521",
+    "title": "From WIMP to FIMP during reheating: collider vs non-collider probes for p-wave annihilation",
+    "score": 84.0,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.37160",
+    "title": "One-loop scotogenic models with a $\\mathbb{Z}_N$ symmetry",
+    "score": 80.2,
+    "section": "new"
+   },
+   {
+    "arxiv": "2601.02503",
+    "title": "Dark matter and scalar sector in a novel two-loop scotogenic neutrino mass model",
+    "score": 49.5,
+    "section": "replacement"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "page": "hep-ph-2026-12-22.html",
+  "built": "2026-12-23",
+  "code": "9ce8316673b1",
+  "nlist": 177,
+  "nrel": 61,
+  "top": [
+   {
+    "arxiv": "2612.33051",
+    "title": "Matching scotogenic seesaw model onto SMEFT extended with new light particles",
+    "score": 61.3,
+    "section": "new"
+   },
+   {
+    "arxiv": "1903.03616",
+    "title": "Dark Matter through the Higgs portal",
+    "score": 56.4,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.34385",
+    "title": "Exploring QCD-like strongly interacting dark sectors with a gauged $U(1)_{L_μ-L_τ}$ symmetry",
+    "score": 55.5,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "page": "hep-ph-2026-12-21.html",
-  "built": "2026-12-22",
+  "built": "2026-12-23",
   "code": "9ce8316673b1",
   "nlist": 78,
   "nrel": 27,
