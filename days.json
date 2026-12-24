@@ -1,16 +1,44 @@
 [
  {
+  "date": "2026-12-24",
+  "page": "hep-ph-2026-12-24.html",
+  "built": "2026-12-24",
+  "code": "9ce8316673b1",
+  "nlist": 89,
+  "nrel": 24,
+  "top": [
+   {
+    "arxiv": "2609.15118",
+    "title": "Did LZ see modified cosmology?",
+    "score": 72.6,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.38573",
+    "title": "Probing up-flavoured portal dark QCD at the energy and intensity frontiers",
+    "score": 50.5,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.37779",
+    "title": "Rise of the Lepto-axion: Dark Matter and Baryogenesis with Lepton Flavor Instantons, Monopoles and Sphalerons",
+    "score": 47.1,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "page": "hep-ph-2026-12-23.html",
-  "built": "2026-12-23",
+  "built": "2026-12-24",
   "code": "9ce8316673b1",
   "nlist": 111,
-  "nrel": 30,
+  "nrel": 32,
   "top": [
    {
     "arxiv": "2605.27521",
     "title": "From WIMP to FIMP during reheating: collider vs non-collider probes for p-wave annihilation",
-    "score": 84.0,
+    "score": 83.5,
     "section": "replacement"
    },
    {
@@ -22,7 +50,7 @@
    {
     "arxiv": "2601.02503",
     "title": "Dark matter and scalar sector in a novel two-loop scotogenic neutrino mass model",
-    "score": 49.5,
+    "score": 61.5,
     "section": "replacement"
    }
   ]
@@ -30,10 +58,10 @@
  {
   "date": "2026-12-22",
   "page": "hep-ph-2026-12-22.html",
-  "built": "2026-12-23",
+  "built": "2026-12-24",
   "code": "9ce8316673b1",
   "nlist": 177,
-  "nrel": 61,
+  "nrel": 64,
   "top": [
    {
     "arxiv": "2612.33051",
