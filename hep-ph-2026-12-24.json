@@ -1308,7 +1308,7 @@
 "section": "replacement",
 "recid": "3235974",
 "src": "INSPIRE",
-"nref": 61,
+"nref": 63,
 "title": "Exploring the nature of $X(2370)$ from a light-quark perspective",
 "authors": [
 "Yun-Hua Chen"
@@ -2327,60 +2327,6 @@
 "score": 5.1
 },
 {
-"arxiv": "2612.38394",
-"section": "new",
-"recid": "3247646",
-"src": "INSPIRE",
-"nref": 14,
-"title": "Testing Heavy-Neutrino Multiplicity with Grouped Flavour Strengths in the Type-I Seesaw",
-"authors": [
-"Kainat Qamar"
-],
-"abstract": "I investigate whether flavour-dependent heavy-neutrino measurements can constrain the num- ber of heavy neutrinos in the low-scale type-I seesaw when individual heavy states are not fully resolved. Starting from the exact Takagi mass-block identity, I derive phase-independent singular- value inequalities for the mass-weighted active-heavy mixing matrix under the two-singlet and at-most-three-singlet hypotheses. I translate these inequalities into necessary consistency condi- tions involving grouped mass-weighted flavour strengths, allowing for unequal heavy masses and flavour-independent state weights. Explicit four-singlet tree-level constructions and an algebraic illustration demonstrate that combining all three charged-lepton flavours can exclude a restricted- multiplicity hypothesis even when all pairwise flavour conditions are satisfied. Conservative exten- sions accounting for bounded reconstruction uncertainties, additive contamination, and constant effective active-sector mass corrections are developed. A local scan of 12 000 configurations, high- precision diagonalization of three selected benchmark points, a conditional radiative extension, and an idealized collider discussion illustrate the discriminatory power, limitations, and experimental requirements of the proposed certificates.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.026,
-"3184726"
-],
-[
-0.01,
-"1365306"
-],
-[
-0.01,
-"1294681"
-]
-],
-"topE": [
-[
-0.067,
-"3072051"
-],
-[
-0.052,
-"2715897"
-],
-[
-0.046,
-"2921177"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.07,
-0.19,
-0.0,
-0.0
-],
-"score": 5.0
-},
-{
 "arxiv": "2612.38549",
 "section": "new",
 "recid": "",
@@ -2443,6 +2389,60 @@
 0.0
 ],
 "score": 5.0
+},
+{
+"arxiv": "2612.38394",
+"section": "new",
+"recid": "3247646",
+"src": "INSPIRE",
+"nref": 22,
+"title": "Testing Heavy-Neutrino Multiplicity with Grouped Flavour Strengths in the Type-I Seesaw",
+"authors": [
+"Kainat Qamar"
+],
+"abstract": "We investigate heavy-neutrino multiplicity in the type-I seesaw using flavour measurements that need not resolve every heavy state. From the exact Takagi mass-block identity, we derive phase-independent singular-value bounds and express them as necessary conditions on the mass-weighted flavour strengths of two disjoint groups. For the canonical tree-level seesaw with at most three singlets, the strongest pairwise and combined three-flavour certificates satisfy $B_{\\rm pair}\\leq m_3$ and $B_{3f}\\leq m_3+m_1$, respectively, with $m_1$ and $m_3$ the smallest and largest light-neutrino masses. These bounds allow unequal heavy masses and flavour-independent state weights; a separate product bound applies to two singlets. Four-singlet seesaw solutions demonstrate that the combined bound can be violated even when all pairwise bounds are satisfied. We extend the analysis to bounded reconstruction uncertainties, additive contamination and constant effective active-sector mass corrections. A local scan of 12\\,000 leading-order configurations, high-precision diagonalization of selected benchmarks and finite one-loop active-block checks illustrate the test. Inclusive production estimates also show the experimental limitations of the combined-only benchmarks considered here.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.021,
+"3184726"
+],
+[
+0.009,
+"1365306"
+],
+[
+0.008,
+"1294681"
+]
+],
+"topE": [
+[
+0.072,
+"2921177"
+],
+[
+0.069,
+"3183927"
+],
+[
+0.059,
+"2715897"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.06,
+0.2,
+0.0,
+0.0
+],
+"score": 4.8
 },
 {
 "arxiv": "2612.38236",
@@ -3530,7 +3530,7 @@
 "Shahin Iqbal",
 "Urs Achim Wiedemann"
 ],
-"abstract": "In strongly ordered collinear limits, triple-collinear $1\\to 3$ splitting functions factorize into products of $1\\to 2$ splitting functions. Here, we investigate whether, and under which conditions, this factorization persists in a finite QCD medium. To this end, we reformulate the opacity expansion as a medium-modification of the compact Catani-Grazzini representation of collinear $1\\to n$ splitting functions. We compute the fully differential medium-modified triple-collinear $q\\to q c\\bar{c}$ splitting function \\revision{to first order in opacity,} and show that it can be expressed as a sum of momentum-shifted vacuum $q\\to q c\\bar{c}$ splitting functions multiplied by simple interference factors. In vacuum, this splitting function has a single strongly ordered collinear limit, in which the invariant mass of the outgoing $c\\bar{c}$ pair is much smaller than all other invariant masses. The medium-modified splitting function instead exhibits three distinct strongly ordered limits, depending on how the relevant invariant masses -- multiplied by a boost factor and interpretable as inverse formation times -- compare with the medium length. Remarkably, in all three cases the triple-collinear splitting factorizes also in the medium into a tensor product of $q\\to qg$ and $g\\to c\\bar{c}$ splitting functions. In two of these limits, the latter are medium modified to first order in opacity. \\revision{Moreover,} we relate our results to the longstanding problem of overlapping formation times and discuss their implications for jet-quenching parton showers based on medium-modified $1\\to 2$ splittings. We also outline further applications of our formalism and note that our results may inform future phenomenological studies of spin (de)correlations in final-state radiation in dense QCD matter.",
+"abstract": "In strongly ordered collinear limits, triple-collinear $1\\to 3$ splitting functions factorize into products of $1\\to 2$ splitting functions. Here, we investigate whether, and under which conditions, this factorization persists in a finite QCD medium. To this end, we reformulate the opacity expansion as a medium-modification of the compact Catani-Grazzini representation of collinear $1\\to n$ splitting functions. We compute the fully differential medium-modified triple-collinear $q\\to q c\\bar{c}$ splitting function to first order in opacity, and show that it can be expressed as a sum of momentum-shifted vacuum $q\\to q c\\bar{c}$ splitting functions multiplied by simple interference factors. In vacuum, this splitting function has a single strongly ordered collinear limit, in which the invariant mass of the outgoing $c\\bar{c}$ pair is much smaller than all other invariant masses. The medium-modified splitting function instead exhibits three distinct strongly ordered limits, depending on how the relevant invariant masses -- multiplied by a boost factor and interpretable as inverse formation times -- compare with the medium length. Remarkably, in all three cases the triple-collinear splitting factorizes also in the medium into a tensor product of $q\\to qg$ and $g\\to c\\bar{c}$ splitting functions. In two of these limits, the latter are medium modified to first order in opacity. Moreover, we relate our results to the longstanding problem of overlapping formation times and discuss their implications for jet-quenching parton showers based on medium-modified $1\\to 2$ splittings. We also outline further applications of our formalism and note that our results may inform future phenomenological studies of spin (de)correlations in final-state radiation in dense QCD matter.",
 "citR": [],
 "citE": [],
 "topR": [
@@ -4870,7 +4870,7 @@
 "section": "new",
 "recid": "3247592",
 "src": "INSPIRE",
-"nref": 101,
+"nref": 104,
 "title": "Quark Sivers Function and Qiu-Sterman Evolution at Two Loops",
 "authors": [
 "Long-Bin Chen",

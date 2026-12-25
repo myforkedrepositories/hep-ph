@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-25",
+  "page": "hep-ph-2026-12-25.html",
+  "built": "2026-12-25",
+  "code": "9ce8316673b1",
+  "nlist": 66,
+  "nrel": 24,
+  "top": [
+   {
+    "arxiv": "2606.19439",
+    "title": "From Rags to Jeans: Axion Miniclusters from Early matter domination",
+    "score": 77.5,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2603.15382",
+    "title": "A Minimal Realization of Type-I Seesaw with Radiative Dirac Masses via a Non-Invertible Fusion Rule",
+    "score": 61.5,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.40034",
+    "title": "Exothermic inelastic scattering in two-fermion Higgs-portal dark matter",
+    "score": 59.6,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "page": "hep-ph-2026-12-24.html",
-  "built": "2026-12-24",
+  "built": "2026-12-25",
   "code": "9ce8316673b1",
   "nlist": 89,
   "nrel": 24,
@@ -30,7 +58,7 @@
  {
   "date": "2026-12-23",
   "page": "hep-ph-2026-12-23.html",
-  "built": "2026-12-24",
+  "built": "2026-12-25",
   "code": "9ce8316673b1",
   "nlist": 111,
   "nrel": 32,

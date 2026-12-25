@@ -23,11 +23,11 @@
 "2971033",
 "2944101",
 "2842814",
-"2803135",
 "2811077",
+"2803135",
 "2935590",
-"2842478",
 "2904433",
+"2842478",
 "2655647",
 "2673377",
 "2819170",
@@ -108,17 +108,17 @@
 ],
 "abstract": "Neutrino masses and dark matter are two of the clearest indications of physics beyond the Standard Model. Scotogenic models account for both: neutrino masses are generated radiatively by new particles that are charged under a symmetry, which also stabilizes the dark matter. We classify one-loop scotogenic models for Majorana neutrino masses in which this symmetry is an unbroken $\\Z{N}$, with $3\\le N\\le8$, instead of the usual $\\Z2$, and the new fields are up to five $SU(2)$ singlets and doublets. We find 378 field contents with viable dark matter; with one copy of each field, 212 of them give at least two massive neutrinos. Unlike a $\\Z2$, a $\\Z{N}$ allows neutrino masses to arise from loops with Dirac fermions, in which the $\\Z{N}$ charge flows unbroken around the loop. For odd $N$ this is the only possibility, and with one copy of each field it leaves the lightest neutrino massless at one loop. The dark sector displays features that a single $\\Z2$ does not allow: in most models the dark matter necessarily contains a particle that does not take part in neutrino masses, many models have semi-annihilations that produce a monochromatic neutrino, and up to four dark matter particles can be stable. We give benchmark models for each $N$ and the complete catalog, with the main features of each model, also as an interactive file. To our knowledge, most of these models have not been studied before, so the catalog provides a starting point for exploring new scenarios that link neutrino masses and dark matter.",
 "citR": [
-"1686334",
+"1803365",
 "1869725",
-"1294681",
-"1249404",
-"1365306",
-"2614919",
-"2794409",
+"1686334",
 "1764733",
+"1294681",
+"1365306",
 "1990302",
+"2614919",
 "2686856",
-"1803365"
+"2794409",
+"1249404"
 ],
 "citE": [
 "2963992",
@@ -203,10 +203,10 @@
 ],
 "abstract": "We propose an extended $3+1$ Higgs doublet model where the Standard Model (SM) gauge structure is enhanced by the discrete symmetry $Q_6 \\times Z_2 \\times Z_4$, and the fermion content is extended with right-handed Majorana neutrinos. The scalar sector, besides four $SU(2)$ doublets, incorporates several gauge-singlet scalars. Although the scalar particle content is extended, the number of low-energy effective parameters is considerably reduced, thereby rendering the model predictive. In our model, the tiny active neutrino masses arise from a novel radiative seesaw mechanism at two-loop level and the leptonic mixing features the cobimaximal mixing pattern compatible with neutrino oscillation experimental data. Along with this, the proposed model is consistent with SM quark masses and mixings as well as with the constraints arising from dark matter relic density and dark matter direct detection. Our analysis reveals that the best-fit point satisfying dark matter constraints yields a non-SM scalar with mass near $95$ GeV, which could be a possible candidate for the observed $95$ GeV diphoton excess. We further obtain other non SM scalars with masses at the subTeV scale which are within the LHC reach, while successfully complying with the experimental bounds arising from collider searches.",
 "citR": [
-"1708907",
 "1455793",
-"1402978",
-"1365306"
+"1365306",
+"1708907",
+"1402978"
 ],
 "citE": [
 "1858425",
@@ -3104,7 +3104,7 @@
 "section": "replacement",
 "recid": "3161842",
 "src": "INSPIRE",
-"nref": 95,
+"nref": 96,
 "title": "Validity of the Effective Theory of Multifield Inflation",
 "authors": [
 "Andrea Ambrosi de Magistris",
