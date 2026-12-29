@@ -91,8 +91,8 @@
 "3110478",
 "2183252",
 "1955934",
-"2048082",
 "2100409",
+"2048082",
 "1996668",
 "2059568",
 "1904961",
@@ -103,8 +103,8 @@
 "1796734",
 "1744787",
 "1667059",
-"1764403",
 "1759881",
+"1764403",
 "1717279",
 "1730029",
 "1720924",
@@ -116,26 +116,26 @@
 "1708907"
 ],
 [
-0.036,
+0.037,
 "1854224"
 ],
 [
-0.034,
+0.035,
 "1755250"
 ]
 ],
 "topE": [
 [
-0.631,
+1.0,
+"3129823"
+],
+[
+0.633,
 "3144122"
 ],
 [
-0.334,
+0.338,
 "2835172"
-],
-[
-0.292,
-"2931725"
 ]
 ],
 "isme": false,
@@ -144,7 +144,8 @@
 "dirac neutrino mass",
 "viable parameter space",
 "neutrino mass",
-"one-loop level"
+"one-loop level",
+"seesaw mechanism"
 ],
 "watch": [],
 "parts": [
@@ -152,9 +153,9 @@
 0.12,
 1,
 0.0,
-0.78
+0.79
 ],
-"score": 61.5
+"score": 61.6
 },
 {
 "arxiv": "2612.40034",
@@ -169,8 +170,8 @@
 "abstract": "We investigate exothermic inelastic scattering off xenon nuclei in a model of two-component fermionic dark matter. The two nearly degenerate Majorana fermions, $χ_1$ and $χ_2$, couple through an off-diagonal Yukawa interaction to a real scalar singlet that mixes with the Standard Model Higgs boson. We find that this mechanism offers a viable interpretation of the excess associated with the $248\\,\\mathrm{keV}$ recoil candidate reported by LUX-ZEPLIN (LZ). For the parameters in our scan that reproduce the observed relic abundance, $χ_2$ accounts for nearly half of the dark matter today. Despite this sizable population, the predicted photon flux from $χ_2\\toχ_1γγ$ remains below $5\\%$ of the INTEGRAL/SPI limit. We analyze the LZ search and high-energy sideband data jointly using an approximate likelihood. The solutions that pass our test at 90\\% confidence span $χ_1$ masses from $66$ to $926\\,\\mathrm{GeV}$. For these solutions, $p$-wave suppression keeps the dark matter annihilation rate in the Sun well below IceCube's limits for representative final states. The best fit in our scan, at $m_\\text{DM}\\simeq68\\,\\mathrm{GeV}$ and $δ\\simeq780\\,\\mathrm{keV}$, has a higher likelihood than the background-only hypothesis.",
 "citR": [],
 "citE": [
-"3215016",
 "3217265",
+"3215016",
 "3244962",
 "3202840",
 "3201080",
@@ -256,7 +257,7 @@
 ],
 "topE": [
 [
-0.25,
+0.251,
 "3202840"
 ],
 [
@@ -286,9 +287,9 @@
 0.17,
 0.72,
 0.0,
-0.9
+0.89
 ],
-"score": 49.2
+"score": 49.1
 },
 {
 "arxiv": "2512.09072",
@@ -312,7 +313,7 @@
 "1589847"
 ],
 [
-0.073,
+0.072,
 "1455793"
 ],
 [
@@ -326,7 +327,7 @@
 "1746620"
 ],
 [
-0.1,
+0.099,
 "2660030"
 ],
 [
@@ -349,9 +350,9 @@
 0.24,
 0.32,
 0.0,
-0.83
+0.82
 ],
-"score": 44.7
+"score": 44.6
 },
 {
 "arxiv": "2612.41153",
@@ -394,7 +395,7 @@
 "2810207"
 ],
 [
-0.064,
+0.065,
 "2802615"
 ]
 ],
@@ -409,9 +410,9 @@
 0.17,
 0.72,
 0.0,
-0.17
+0.16
 ],
-"score": 41.9
+"score": 41.8
 },
 {
 "arxiv": "2612.41266",
@@ -439,13 +440,13 @@
 "2826987"
 ],
 [
-0.034,
+0.035,
 "2860896"
 ]
 ],
 "topE": [
 [
-0.159,
+0.16,
 "3090368"
 ],
 [
@@ -469,9 +470,9 @@
 0.15,
 0.46,
 0.0,
-0.7
+0.69
 ],
-"score": 34.2
+"score": 34.1
 },
 {
 "arxiv": "2612.40851",
@@ -570,7 +571,7 @@
 "2616081"
 ],
 [
-0.083,
+0.084,
 "3243823"
 ],
 [
@@ -610,7 +611,7 @@
 ],
 "topR": [
 [
-0.035,
+0.034,
 "3130296"
 ],
 [
@@ -645,12 +646,12 @@
 "watch": [],
 "parts": [
 0.48,
-0.11,
+0.1,
 0.28,
 0.0,
-0.26
+0.25
 ],
-"score": 26.9
+"score": 26.8
 },
 {
 "arxiv": "2612.39898",
@@ -711,9 +712,9 @@
 0.11,
 0.28,
 0.0,
-0.3
+0.31
 ],
-"score": 26.2
+"score": 26.3
 },
 {
 "arxiv": "2610.21879",
@@ -751,7 +752,7 @@
 "2828406"
 ],
 [
-0.054,
+0.053,
 "1089014"
 ],
 [
@@ -805,16 +806,16 @@
 ],
 "topE": [
 [
-0.025,
+0.024,
 "3243041"
 ],
 [
-0.021,
-"3227657"
+0.02,
+"2817040"
 ],
 [
 0.02,
-"3243223"
+"3227657"
 ]
 ],
 "isme": false,
@@ -830,7 +831,7 @@
 0.5,
 0.0
 ],
-"score": 21.9
+"score": 21.8
 },
 {
 "arxiv": "2612.40679",
@@ -1047,12 +1048,12 @@
 "3152706"
 ],
 [
-0.024,
-"3243041"
+0.026,
+"3129823"
 ],
 [
-0.02,
-"3141748"
+0.023,
+"3243041"
 ]
 ],
 "isme": false,
@@ -1100,16 +1101,16 @@
 ],
 "topE": [
 [
-0.028,
+0.027,
 "3243041"
 ],
 [
-0.023,
-"3227657"
+0.022,
+"3091093"
 ],
 [
-0.023,
-"3243223"
+0.022,
+"3227657"
 ]
 ],
 "isme": false,
@@ -1123,7 +1124,7 @@
 0.0,
 0.0
 ],
-"score": 17.0
+"score": 16.9
 },
 {
 "arxiv": "2612.08800",
@@ -1159,15 +1160,15 @@
 ],
 "topE": [
 [
-0.019,
+0.018,
 "3243041"
 ],
 [
-0.016,
+0.015,
 "3227657"
 ],
 [
-0.016,
+0.015,
 "3243223"
 ]
 ],
@@ -1261,7 +1262,7 @@
 "1755250"
 ],
 [
-0.048,
+0.047,
 "1402978"
 ],
 [
@@ -1271,7 +1272,7 @@
 ],
 "topE": [
 [
-0.094,
+0.093,
 "3178456"
 ],
 [
@@ -1280,7 +1281,7 @@
 ],
 [
 0.086,
-"3173050"
+"1674879"
 ]
 ],
 "isme": false,
@@ -1332,11 +1333,11 @@
 ],
 "topE": [
 [
-0.251,
+0.252,
 "3128752"
 ],
 [
-0.193,
+0.194,
 "2706040"
 ],
 [
@@ -1346,16 +1347,14 @@
 ],
 "isme": false,
 "coauthors": [],
-"topics": [
-"gravitational wave"
-],
+"topics": [],
 "watch": [],
 "parts": [
 0.0,
 0.07,
 0.72,
 0.0,
-0.1
+0.09
 ],
 "score": 13.7
 },
@@ -1405,8 +1404,7 @@
 "isme": false,
 "coauthors": [],
 "topics": [
-"primordial black hole",
-"gravitational wave"
+"primordial black hole"
 ],
 "watch": [],
 "parts": [
@@ -1414,9 +1412,9 @@
 0.16,
 0.25,
 0.0,
-0.41
+0.4
 ],
-"score": 12.6
+"score": 12.5
 },
 {
 "arxiv": "2612.40839",
@@ -1444,7 +1442,7 @@
 "3094526"
 ],
 [
-0.035,
+0.036,
 "1803365"
 ],
 [
@@ -1540,6 +1538,66 @@
 0.13
 ],
 "score": 8.8
+},
+{
+"arxiv": "2612.41389",
+"section": "cross",
+"recid": "3248205",
+"src": "INSPIRE",
+"nref": 56,
+"title": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential",
+"authors": [
+"Jingtao You",
+"Linghao Song",
+"Hong-Jian He",
+"Xingang Chen",
+"Yi Wang"
+],
+"abstract": "Computing the full primordial bispectrum generated by fermion loops at finite chemical potential has been a longstanding challenge. We derive for the first time an analytic representation of the full bispectrum induced by Majorana or Dirac fermion triangle loops with nonzero chemical potential, such as those generated by right-handed neutrinos. We obtain a compact analytic formula for the exact bispectrum whose terms can be evaluated without numerical integration. This formula covers all the momentum-triangles with nonzero sides for arbitrary masses and chemical potentials, including the folded configuration and squeezed limit as special cases. We demonstrate analytically that the bispectrum can be substantially enhanced at comparable momenta relative to the squeezed limit. We further extract the analytic background and the oscillatory Cosmological Collider (CC) signals for the full shape of momentum triangles in large-chemical-potential and small-mass limits. We identify oscillatory CC signals along three directions in the full shape function, which contains substantially richer information than the squeezed limit.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.041,
+"3184726"
+],
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+]
+],
+"topE": [
+[
+0.061,
+"2737356"
+],
+[
+0.053,
+"3070661"
+],
+[
+0.052,
+"3239245"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [
+"dirac fermion"
+],
+"watch": [],
+"parts": [
+0.0,
+0.1,
+0.17,
+0.0,
+0.31
+],
+"score": 8.7
 },
 {
 "arxiv": "2612.35242",
@@ -1641,16 +1699,18 @@
 ],
 "isme": false,
 "coauthors": [],
-"topics": [],
+"topics": [
+"seesaw mechanism"
+],
 "watch": [],
 "parts": [
 0.06,
 0.1,
 0.12,
 0.0,
-0.09
+0.1
 ],
-"score": 7.6
+"score": 7.7
 },
 {
 "arxiv": "2612.40078",
@@ -1669,16 +1729,16 @@
 ],
 "topR": [
 [
+0.019,
+"3246216"
+],
+[
 0.016,
 "731108"
 ],
 [
 0.016,
 "1220579"
-],
-[
-0.011,
-"1249404"
 ]
 ],
 "topE": [
@@ -1701,12 +1761,12 @@
 "watch": [],
 "parts": [
 0.06,
-0.05,
+0.06,
 0.22,
 0.0,
 0.0
 ],
-"score": 6.9
+"score": 7.1
 },
 {
 "arxiv": "2612.41190",
@@ -1754,16 +1814,14 @@
 ],
 "isme": false,
 "coauthors": [],
-"topics": [
-"gravitational wave"
-],
+"topics": [],
 "watch": [],
 "parts": [
 0.0,
 0.05,
 0.29,
 0.0,
-0.1
+0.09
 ],
 "score": 6.9
 },
@@ -1825,64 +1883,6 @@
 "score": 6.2
 },
 {
-"arxiv": "2612.41389",
-"section": "cross",
-"recid": "3248205",
-"src": "INSPIRE",
-"nref": 56,
-"title": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential",
-"authors": [
-"Jingtao You",
-"Linghao Song",
-"Hong-Jian He",
-"Xingang Chen",
-"Yi Wang"
-],
-"abstract": "Computing the full primordial bispectrum generated by fermion loops at finite chemical potential has been a longstanding challenge. We derive for the first time an analytic representation of the full bispectrum induced by Majorana or Dirac fermion triangle loops with nonzero chemical potential, such as those generated by right-handed neutrinos. We obtain a compact analytic formula for the exact bispectrum whose terms can be evaluated without numerical integration. This formula covers all the momentum-triangles with nonzero sides for arbitrary masses and chemical potentials, including the folded configuration and squeezed limit as special cases. We demonstrate analytically that the bispectrum can be substantially enhanced at comparable momenta relative to the squeezed limit. We further extract the analytic background and the oscillatory Cosmological Collider (CC) signals for the full shape of momentum triangles in large-chemical-potential and small-mass limits. We identify oscillatory CC signals along three directions in the full shape function, which contains substantially richer information than the squeezed limit.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.041,
-"3184726"
-],
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-]
-],
-"topE": [
-[
-0.061,
-"2737356"
-],
-[
-0.053,
-"3070661"
-],
-[
-0.052,
-"3239245"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.1,
-0.17,
-0.0,
-0.06
-],
-"score": 6.1
-},
-{
 "arxiv": "2501.17121",
 "section": "replacement",
 "recid": "2873413",
@@ -1930,16 +1930,14 @@
 ],
 "isme": false,
 "coauthors": [],
-"topics": [
-"gravitational wave"
-],
+"topics": [],
 "watch": [],
 "parts": [
 0.0,
 0.04,
 0.26,
 0.0,
-0.1
+0.09
 ],
 "score": 6.1
 },
@@ -2026,12 +2024,12 @@
 "3184726"
 ],
 [
-0.009,
-"1365306"
+0.013,
+"3247277"
 ],
 [
-0.008,
-"1294681"
+0.009,
+"1365306"
 ]
 ],
 "topE": [
@@ -2059,7 +2057,7 @@
 0.0,
 0.0
 ],
-"score": 4.8
+"score": 4.9
 },
 {
 "arxiv": "2612.41150",
@@ -2350,6 +2348,60 @@
 "score": 2.3
 },
 {
+"arxiv": "2608.03747",
+"section": "replacement",
+"recid": "3187351",
+"src": "INSPIRE",
+"nref": 54,
+"title": "Logarithmic Soft Photon Theorem and Waveform Tails in Higher Dimensions",
+"authors": [
+"Biswajit Sahoo"
+],
+"abstract": "We derive the leading logarithmic soft-photon theorem in \\(d>4\\) spacetime dimensions and its classical radiative counterpart. A direct one-loop analysis in massive scalar quantum electrodynamics (QED) yields a factorizing soft term of order \\(ω^{d-4}\\lnω\\), although the charged-particle \\(S\\)-matrix is infrared finite. The logarithm is generated by the scale-invariant loop-momentum region \\(ω\\ll|\\ell|\\llΛ\\), where \\(Λ\\) denotes a characteristic hard-particle energy scale. At leading radiative order, the corresponding logarithmic contribution to the classical electromagnetic waveform arises from the long-range acceleration of the asymptotic charged particles. In even \\(d\\geq6\\), the straight-line motion generating radiative order waveform is distributionally supported in retarded time within an interval whose width is set by the characteristic size of the hard-scattering region, whereas the asymptotic acceleration term produces universal early- and late-time radiative tails proportional to \\(|u|^{-(3d-10)/2}\\). In odd \\(d\\geq5\\), straight-line motion already gives a late-time tail at the leading radiative order proportional to \\(u^{-(d-4)/2}\\). The acceleration correction adds universal late- and early-time terms proportional, respectively, to \\(\\ln u/u^{(3d-10)/2}\\) and \\(|u|^{-(3d-10)/2}\\). A comparison of Feynman and retarded boundary conditions separates the classically radiative contribution from the intrinsically quantum part of the logarithmic soft factor.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.009,
+"2627241"
+],
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"860906"
+]
+],
+"topE": [
+[
+0.038,
+"3245877"
+],
+[
+0.02,
+"2815011"
+],
+[
+0.02,
+"3196194"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.02,
+0.11,
+0.0,
+0.0
+],
+"score": 2.3
+},
+{
 "arxiv": "2612.39790",
 "section": "cross",
 "recid": "3248009",
@@ -2385,7 +2437,7 @@
 "2960546"
 ],
 [
-0.017,
+0.016,
 "3075243"
 ],
 [
@@ -2739,60 +2791,6 @@
 0.0
 ],
 "score": 1.8
-},
-{
-"arxiv": "2608.03747",
-"section": "replacement",
-"recid": "3187351",
-"src": "INSPIRE",
-"nref": 54,
-"title": "Logarithmic Soft Photon Theorem and Waveform Tails in Higher Dimensions",
-"authors": [
-"Biswajit Sahoo"
-],
-"abstract": "We derive the leading logarithmic soft-photon theorem in \\(d>4\\) spacetime dimensions and its classical radiative counterpart. A direct one-loop analysis in massive scalar quantum electrodynamics (QED) yields a factorizing soft term of order \\(ω^{d-4}\\lnω\\), although the charged-particle \\(S\\)-matrix is infrared finite. The logarithm is generated by the scale-invariant loop-momentum region \\(ω\\ll|\\ell|\\llΛ\\), where \\(Λ\\) denotes a characteristic hard-particle energy scale. At leading radiative order, the corresponding logarithmic contribution to the classical electromagnetic waveform arises from the long-range acceleration of the asymptotic charged particles. In even \\(d\\geq6\\), the straight-line motion generating radiative order waveform is distributionally supported in retarded time within an interval whose width is set by the characteristic size of the hard-scattering region, whereas the asymptotic acceleration term produces universal early- and late-time radiative tails proportional to \\(|u|^{-(3d-10)/2}\\). In odd \\(d\\geq5\\), straight-line motion already gives a late-time tail at the leading radiative order proportional to \\(u^{-(d-4)/2}\\). The acceleration correction adds universal late- and early-time terms proportional, respectively, to \\(\\ln u/u^{(3d-10)/2}\\) and \\(|u|^{-(3d-10)/2}\\). A comparison of Feynman and retarded boundary conditions separates the classically radiative contribution from the intrinsically quantum part of the logarithmic soft factor.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.009,
-"2627241"
-],
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"860906"
-]
-],
-"topE": [
-[
-0.02,
-"2815011"
-],
-[
-0.02,
-"3196194"
-],
-[
-0.014,
-"3156721"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.02,
-0.06,
-0.0,
-0.0
-],
-"score": 1.5
 },
 {
 "arxiv": "2612.41164",
@@ -3276,16 +3274,16 @@
 ],
 "topE": [
 [
-0.014,
+0.013,
 "2832249"
+],
+[
+0.012,
+"816468"
 ],
 [
 0.008,
 "3193100"
-],
-[
-0.008,
-"2169464"
 ]
 ],
 "isme": false,
@@ -3643,9 +3641,9 @@
 {
 "arxiv": "2612.40946",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 32,
+"recid": "31068",
+"src": "INSPIRE",
+"nref": 31,
 "title": "Sea quark content of nucleons: Flavour distribution asymmetry or isospin symmetry breaking?",
 "authors": [
 "Bo-Qiang Ma"
