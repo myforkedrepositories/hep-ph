@@ -1,11 +1,39 @@
 [
  {
+  "date": "2026-12-31",
+  "page": "hep-ph-2026-12-31.html",
+  "built": "2026-12-31",
+  "code": "9ce8316673b1",
+  "nlist": 102,
+  "nrel": 28,
+  "top": [
+   {
+    "arxiv": "2612.48181",
+    "title": "A three-Higgs-doublet model for the 95 GeV excesses",
+    "score": 54.5,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.48719",
+    "title": "Phase-Space Reprocessing of Freeze-In Dark Matter by Dark-Sector Interactions",
+    "score": 42.3,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.41153",
+    "title": "Millicharged particles: a pedagogical review",
+    "score": 41.4,
+    "section": "replacement"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "page": "hep-ph-2026-12-30.html",
-  "built": "2026-12-30",
+  "built": "2026-12-31",
   "code": "9ce8316673b1",
   "nlist": 82,
-  "nrel": 30,
+  "nrel": 32,
   "top": [
    {
     "arxiv": "2512.16809",
@@ -22,7 +50,7 @@
    {
     "arxiv": "2612.45448",
     "title": "Superradiant dark photon clouds around slowly spinning primordial black holes",
-    "score": 49.5,
+    "score": 49.4,
     "section": "cross"
    }
   ]
@@ -30,10 +58,10 @@
  {
   "date": "2026-12-29",
   "page": "hep-ph-2026-12-29.html",
-  "built": "2026-12-30",
+  "built": "2026-12-31",
   "code": "9ce8316673b1",
   "nlist": 134,
-  "nrel": 43,
+  "nrel": 44,
   "top": [
    {
     "arxiv": "2612.44711",
